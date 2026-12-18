@@ -1,0 +1,490 @@
+{
+  "generated_utc": "2026-11-30T00:25:12+00:00",
+  "scope": {
+    "days": [
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27"
+    ],
+    "block_minutes": 5,
+    "strikes_per_day": 8
+  },
+  "official_close": {
+    "2026-11-20": 6910.39,
+    "2026-11-23": 7237.17,
+    "2026-11-24": 7201.09,
+    "2026-11-25": 7182.78,
+    "2026-11-27": null
+  },
+  "previous_close": {
+    "2026-11-20": 7175.83,
+    "2026-11-23": 6910.39,
+    "2026-11-24": 7237.17,
+    "2026-11-25": 7201.09,
+    "2026-11-27": 7182.78
+  },
+  "kalshi_level_at_935": {
+    "2026-11-20": 7147.5,
+    "2026-11-23": 7134.615384615385,
+    "2026-11-24": 7168.333333333333,
+    "2026-11-25": 7022.5,
+    "2026-11-27": 7254.166666666667
+  },
+  "strikes": {
+    "2026-11-20": [
+      6900.0,
+      6905.0,
+      6910.0,
+      6915.0,
+      6920.0,
+      6925.0,
+      6930.0,
+      6935.0,
+      6940.0,
+      6945.0,
+      6950.0,
+      6955.0,
+      6960.0,
+      6965.0,
+      6970.0,
+      6975.0,
+      6980.0,
+      6985.0,
+      6990.0,
+      6995.0,
+      7000.0,
+      7005.0,
+      7010.0,
+      7015.0,
+      7020.0,
+      7025.0,
+      7030.0,
+      7035.0,
+      7040.0,
+      7045.0,
+      7050.0,
+      7055.0,
+      7060.0,
+      7065.0,
+      7070.0,
+      7075.0,
+      7080.0,
+      7085.0,
+      7090.0,
+      7095.0,
+      7100.0,
+      7105.0,
+      7110.0,
+      7115.0,
+      7120.0,
+      7125.0,
+      7130.0,
+      7135.0,
+      7140.0,
+      7145.0,
+      7150.0,
+      7155.0,
+      7160.0,
+      7165.0,
+      7170.0,
+      7175.0,
+      7180.0,
+      7185.0,
+      7190.0,
+      7195.0,
+      7200.0,
+      7205.0
+    ],
+    "2026-11-23": [
+      7115.0,
+      7120.0,
+      7125.0,
+      7130.0,
+      7135.0,
+      7140.0,
+      7145.0,
+      7150.0,
+      7165.0,
+      7170.0,
+      7175.0,
+      7180.0,
+      7185.0,
+      7190.0,
+      7195.0,
+      7200.0,
+      7205.0,
+      7210.0,
+      7215.0,
+      7220.0,
+      7225.0,
+      7230.0,
+      7235.0,
+      7240.0,
+      7245.0,
+      7250.0,
+      7255.0,
+      7260.0,
+      7265.0,
+      7270.0,
+      7275.0,
+      7280.0,
+      7285.0,
+      7290.0,
+      7295.0,
+      7300.0,
+      7305.0,
+      7310.0
+    ],
+    "2026-11-24": [
+      7120.0,
+      7125.0,
+      7130.0,
+      7135.0,
+      7140.0,
+      7145.0,
+      7150.0,
+      7155.0,
+      7160.0,
+      7165.0,
+      7170.0,
+      7175.0,
+      7180.0,
+      7185.0,
+      7190.0,
+      7195.0,
+      7200.0,
+      7205.0,
+      7210.0,
+      7215.0,
+      7220.0,
+      7225.0,
+      7230.0,
+      7235.0,
+      7240.0
+    ],
+    "2026-11-25": [
+      6970.0,
+      6975.0,
+      6980.0,
+      6985.0,
+      6990.0,
+      6995.0,
+      7000.0,
+      7005.0,
+      7010.0,
+      7015.0,
+      7020.0,
+      7025.0,
+      7030.0,
+      7035.0,
+      7040.0,
+      7045.0,
+      7050.0,
+      7055.0,
+      7060.0,
+      7065.0,
+      7070.0,
+      7075.0,
+      7080.0,
+      7085.0,
+      7090.0,
+      7095.0,
+      7100.0,
+      7105.0,
+      7110.0,
+      7115.0,
+      7120.0,
+      7125.0,
+      7130.0,
+      7135.0,
+      7140.0,
+      7145.0,
+      7150.0,
+      7155.0,
+      7160.0,
+      7165.0,
+      7170.0,
+      7175.0,
+      7180.0,
+      7185.0,
+      7190.0,
+      7195.0,
+      7200.0,
+      7205.0,
+      7210.0
+    ],
+    "2026-11-27": [
+      7205.0,
+      7210.0,
+      7215.0,
+      7220.0,
+      7225.0,
+      7230.0,
+      7235.0,
+      7240.0,
+      7245.0,
+      7250.0,
+      7255.0,
+      7260.0,
+      7265.0,
+      7270.0,
+      7275.0,
+      7280.0,
+      7285.0,
+      7290.0,
+      7295.0,
+      7300.0,
+      7305.0,
+      7310.0
+    ]
+  },
+  "options": {
+    "provider": "none",
+    "executable_quotes": false,
+    "estimated_cost_usd": null
+  },
+  "fees": {
+    "kalshi_rate": 0.07,
+    "kalshi_multiplier_KXINXU": 1.0,
+    "kalshi_multiplier_KXINX": 1.0,
+    "kalshi_hedge_size": 500,
+    "poly_rate_fallback": 0.05,
+    "poly_rate_by_day": {
+      "2026-11-20": 0.05,
+      "2026-11-23": 0.05,
+      "2026-11-24": 0.05,
+      "2026-11-25": 0.05,
+      "2026-11-27": 0.05
+    },
+    "kalshi_fee_precision": 0.01,
+    "options_per_contract_per_leg": 1.0
+  },
+  "polymarket_markets": {
+    "2026-11-20": {
+      "slug": "spx-up-or-down-on-november-20-2026",
+      "question": "S&P 500 (SPX) Up or Down on November 20?",
+      "rules": "This market will resolve to \"Up\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Friday, November 20, 2026 is higher than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nThis market will resolve to \"Down\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Friday, November 20, 2026 is lower than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nE.g., ordinarily, a market on Monday would refer to the previous Friday for its most recent closing price, unless that Friday were a market holiday, in which case it would refer to Thursday, or the next most recent trading day.\n\nIf the two specified closing prices are exactly equal, this market will resolve 50-50. Note that all figures will be rounded to the nearest cent using standard rounding.\n\nIf SPX does not trade at all during the regular session, the market will resolve 50-50.\n\nIf either of the relevant days are shortened (for example, due to a market holiday schedule), the official closing price published by S&P 500 Index for that shortened session will still be used for resolution.\n\nIf either of the relevant days have no official closing price (for example, due to a trading halt into the market close, system issue, delisting, or other disruption), the market will use the last valid on-exchange trade price of the regular session as the effective closing price.\n\nThe resolution source for this market is the Wall Street Journal, specifically the Close values published by the WSJ under \"Historical Prices\".\n\nUS: https://www.wsj.com/market-data/stocks\nEMEA: https://www.wsj.com/market-data/stocks/emea \nASIA: https://www.wsj.com/market-data/stocks/asia",
+      "fee_rate": 0.05,
+      "condition_id": "0xcee070455d1dd6d0a338183ba930cc54740ff37173d2a1ed87817a564307c6f8",
+      "closed": true,
+      "final_up_price": 0.0,
+      "official_close_source": "wsj"
+    },
+    "2026-11-23": {
+      "slug": "spx-up-or-down-on-november-23-2026",
+      "question": "S&P 500 (SPX) Up or Down on November 23?",
+      "rules": "This market will resolve to \"Up\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Monday, November 23, 2026 is higher than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nThis market will resolve to \"Down\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Monday, November 23, 2026 is lower than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nE.g., ordinarily, a market on Monday would refer to the previous Friday for its most recent closing price, unless that Friday were a market holiday, in which case it would refer to Thursday, or the next most recent trading day.\n\nIf the two specified closing prices are exactly equal, this market will resolve 50-50. Note that all figures will be rounded to the nearest cent using standard rounding.\n\nIf SPX does not trade at all during the regular session, the market will resolve 50-50.\n\nIf either of the relevant days are shortened (for example, due to a market holiday schedule), the official closing price published by S&P 500 Index for that shortened session will still be used for resolution.\n\nIf either of the relevant days have no official closing price (for example, due to a trading halt into the market close, system issue, delisting, or other disruption), the market will use the last valid on-exchange trade price of the regular session as the effective closing price.\n\nThe resolution source for this market is the Wall Street Journal, specifically the Close values published by the WSJ under \"Historical Prices\".\n\nUS: https://www.wsj.com/market-data/stocks\nEMEA: https://www.wsj.com/market-data/stocks/emea \nASIA: https://www.wsj.com/market-data/stocks/asia",
+      "fee_rate": 0.05,
+      "condition_id": "0x9c0f647bc880749d4a48e2019d48eabe47292cd62ea0e5606af6a10adbc9b272",
+      "closed": true,
+      "final_up_price": 1.0,
+      "official_close_source": "wsj"
+    },
+    "2026-11-24": {
+      "slug": "spx-up-or-down-on-november-24-2026",
+      "question": "S&P 500 (SPX) Up or Down on November 24?",
+      "rules": "This market will resolve to \"Up\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Tuesday, November 24, 2026 is higher than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nThis market will resolve to \"Down\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Tuesday, November 24, 2026 is lower than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nE.g., ordinarily, a market on Monday would refer to the previous Friday for its most recent closing price, unless that Friday were a market holiday, in which case it would refer to Thursday, or the next most recent trading day.\n\nIf the two specified closing prices are exactly equal, this market will resolve 50-50. Note that all figures will be rounded to the nearest cent using standard rounding.\n\nIf SPX does not trade at all during the regular session, the market will resolve 50-50.\n\nIf either of the relevant days are shortened (for example, due to a market holiday schedule), the official closing price published by S&P 500 Index for that shortened session will still be used for resolution.\n\nIf either of the relevant days have no official closing price (for example, due to a trading halt into the market close, system issue, delisting, or other disruption), the market will use the last valid on-exchange trade price of the regular session as the effective closing price.\n\nThe resolution source for this market is the Wall Street Journal, specifically the Close values published by the WSJ under \"Historical Prices\".\n\nUS: https://www.wsj.com/market-data/stocks\nEMEA: https://www.wsj.com/market-data/stocks/emea \nASIA: https://www.wsj.com/market-data/stocks/asia",
+      "fee_rate": 0.05,
+      "condition_id": "0x0218d36fb3eb2799b85ebc332e7677d447e9d420e3c6d7c6441defb5cb38e6b8",
+      "closed": true,
+      "final_up_price": 0.0,
+      "official_close_source": "wsj"
+    },
+    "2026-11-25": {
+      "slug": "spx-up-or-down-on-november-25-2026",
+      "question": "S&P 500 (SPX) Up or Down on November 25?",
+      "rules": "This market will resolve to \"Up\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Wednesday, November 25, 2026 is higher than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nThis market will resolve to \"Down\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Wednesday, November 25, 2026 is lower than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nE.g., ordinarily, a market on Monday would refer to the previous Friday for its most recent closing price, unless that Friday were a market holiday, in which case it would refer to Thursday, or the next most recent trading day.\n\nIf the two specified closing prices are exactly equal, this market will resolve 50-50. Note that all figures will be rounded to the nearest cent using standard rounding.\n\nIf SPX does not trade at all during the regular session, the market will resolve 50-50.\n\nIf either of the relevant days are shortened (for example, due to a market holiday schedule), the official closing price published by S&P 500 Index for that shortened session will still be used for resolution.\n\nIf either of the relevant days have no official closing price (for example, due to a trading halt into the market close, system issue, delisting, or other disruption), the market will use the last valid on-exchange trade price of the regular session as the effective closing price.\n\nThe resolution source for this market is the Wall Street Journal, specifically the Close values published by the WSJ under \"Historical Prices\".\n\nUS: https://www.wsj.com/market-data/stocks\nEMEA: https://www.wsj.com/market-data/stocks/emea \nASIA: https://www.wsj.com/market-data/stocks/asia",
+      "fee_rate": 0.05,
+      "condition_id": "0x22154b2b101635b6eae41e86e48050432532907d19fbc525fd5e0f0f89ceabde",
+      "closed": true,
+      "final_up_price": 0.0,
+      "official_close_source": "wsj"
+    },
+    "2026-11-27": {
+      "slug": "spx-up-or-down-on-november-27-2026",
+      "question": "S&P 500 (SPX) Up or Down on November 27?",
+      "rules": "This market will resolve to \"Up\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Friday, November 27, 2026 is higher than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nThis market will resolve to \"Down\" if the official S&P 500 Index closing price for S&P 500 (SPX) on Friday, November 27, 2026 is lower than the official S&P 500 Index closing price for SPX on the most recent prior trading day.\n\nE.g., ordinarily, a market on Monday would refer to the previous Friday for its most recent closing price, unless that Friday were a market holiday, in which case it would refer to Thursday, or the next most recent trading day.\n\nIf the two specified closing prices are exactly equal, this market will resolve 50-50. Note that all figures will be rounded to the nearest cent using standard rounding.\n\nIf SPX does not trade at all during the regular session, the market will resolve 50-50.\n\nIf either of the relevant days are shortened (for example, due to a market holiday schedule), the official closing price published by S&P 500 Index for that shortened session will still be used for resolution.\n\nIf either of the relevant days have no official closing price (for example, due to a trading halt into the market close, system issue, delisting, or other disruption), the market will use the last valid on-exchange trade price of the regular session as the effective closing price.\n\nThe resolution source for this market is the Wall Street Journal, specifically the Close values published by the WSJ under \"Historical Prices\".\n\nUS: https://www.wsj.com/market-data/stocks\nEMEA: https://www.wsj.com/market-data/stocks/emea \nASIA: https://www.wsj.com/market-data/stocks/asia",
+      "fee_rate": 0.05,
+      "condition_id": "0x75612fa5540c2adbf5eaba2feca92fec10847eff5dd2cec8a3a6b204ff6f67bc",
+      "closed": true,
+      "final_up_price": 1.0,
+      "official_close_source": "wsj"
+    }
+  },
+  "notes": [],
+  "leadlag": null,
+  "leadlag_kalshi_vs_polymarket": [
+    {
+      "lag_blocks": -3,
+      "lag_minutes": -15,
+      "corr": -0.04735698271435541,
+      "n": 155
+    },
+    {
+      "lag_blocks": -2,
+      "lag_minutes": -10,
+      "corr": 0.04269622395178605,
+      "n": 160
+    },
+    {
+      "lag_blocks": -1,
+      "lag_minutes": -5,
+      "corr": -0.1795972580517381,
+      "n": 165
+    },
+    {
+      "lag_blocks": 0,
+      "lag_minutes": 0,
+      "corr": 0.7125152775041955,
+      "n": 170
+    },
+    {
+      "lag_blocks": 1,
+      "lag_minutes": 5,
+      "corr": 0.09431744294829836,
+      "n": 165
+    },
+    {
+      "lag_blocks": 2,
+      "lag_minutes": 10,
+      "corr": -0.07688196712912403,
+      "n": 160
+    },
+    {
+      "lag_blocks": 3,
+      "lag_minutes": 15,
+      "corr": -0.06200293734283636,
+      "n": 155
+    }
+  ],
+  "accuracy": null,
+  "headline": {
+    "kalshi_strike_blocks": 2832,
+    "kalshi_blocks_with_two_sided_quote": 2802,
+    "polymarket_blocks": 354,
+    "poly_minus_kalshi_median_cents": 0.5,
+    "cross_venue_indicative": {
+      "checked": 354,
+      "gap_after_fees": 16,
+      "gap_after_fees_without_time_fix": 75,
+      "best_net_cents": 14.17,
+      "note": "Polymarket's history has one price per interval, not a bid/ask, so these are price gaps, not tradable arbitrage. Testing executability needs live order books."
+    },
+    "bundles": {
+      "checked": 354,
+      "all_yes_cheaper_before_fees": 0,
+      "all_yes_profitable_after_fees": 0,
+      "all_no_cheaper_before_fees": 0,
+      "all_no_profitable_after_fees": 0
+    }
+  },
+  "leadlag_kalshi_vs_polymarket_1min": [
+    {
+      "lag_minutes": -10,
+      "corr": 0.0201,
+      "n": 836
+    },
+    {
+      "lag_minutes": -9,
+      "corr": 0.0084,
+      "n": 841
+    },
+    {
+      "lag_minutes": -8,
+      "corr": -0.0784,
+      "n": 846
+    },
+    {
+      "lag_minutes": -7,
+      "corr": -0.061,
+      "n": 851
+    },
+    {
+      "lag_minutes": -6,
+      "corr": 0.0792,
+      "n": 856
+    },
+    {
+      "lag_minutes": -5,
+      "corr": 0.0322,
+      "n": 861
+    },
+    {
+      "lag_minutes": -4,
+      "corr": 0.0173,
+      "n": 866
+    },
+    {
+      "lag_minutes": -3,
+      "corr": -0.1037,
+      "n": 871
+    },
+    {
+      "lag_minutes": -2,
+      "corr": -0.1844,
+      "n": 876
+    },
+    {
+      "lag_minutes": -1,
+      "corr": 0.2238,
+      "n": 881
+    },
+    {
+      "lag_minutes": 0,
+      "corr": 0.6844,
+      "n": 886
+    },
+    {
+      "lag_minutes": 1,
+      "corr": -0.0119,
+      "n": 881
+    },
+    {
+      "lag_minutes": 2,
+      "corr": -0.0118,
+      "n": 876
+    },
+    {
+      "lag_minutes": 3,
+      "corr": -0.0834,
+      "n": 871
+    },
+    {
+      "lag_minutes": 4,
+      "corr": -0.0394,
+      "n": 866
+    },
+    {
+      "lag_minutes": 5,
+      "corr": 0.1166,
+      "n": 861
+    },
+    {
+      "lag_minutes": 6,
+      "corr": -0.0663,
+      "n": 856
+    },
+    {
+      "lag_minutes": 7,
+      "corr": -0.0378,
+      "n": 851
+    },
+    {
+      "lag_minutes": 8,
+      "corr": -0.0066,
+      "n": 846
+    },
+    {
+      "lag_minutes": 9,
+      "corr": -0.0043,
+      "n": 841
+    },
+    {
+      "lag_minutes": 10,
+      "corr": 0.0173,
+      "n": 836
+    }
+  ]
+}

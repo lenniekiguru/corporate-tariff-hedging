@@ -1,0 +1,1209 @@
+{
+ "rows": [
+  {
+   "date": "2026-08-19",
+   "market": "Deal by Aug 31?",
+   "yes": 0.39
+  },
+  {
+   "date": "2026-08-20",
+   "market": "Deal by Aug 31?",
+   "yes": 0.765
+  },
+  {
+   "date": "2026-08-21",
+   "market": "Deal by Aug 31?",
+   "yes": 0.585
+  },
+  {
+   "date": "2026-08-22",
+   "market": "Deal by Aug 31?",
+   "yes": 0.605
+  },
+  {
+   "date": "2026-08-23",
+   "market": "Deal by Aug 31?",
+   "yes": 0.115
+  },
+  {
+   "date": "2026-08-24",
+   "market": "Deal by Aug 31?",
+   "yes": 0.12
+  },
+  {
+   "date": "2026-08-25",
+   "market": "Deal by Aug 31?",
+   "yes": 0.075
+  },
+  {
+   "date": "2026-08-26",
+   "market": "Deal by Aug 31?",
+   "yes": 0.075
+  },
+  {
+   "date": "2026-08-27",
+   "market": "Deal by Aug 31?",
+   "yes": 0.045
+  },
+  {
+   "date": "2026-08-28",
+   "market": "Deal by Aug 31?",
+   "yes": 0.0265
+  },
+  {
+   "date": "2026-08-29",
+   "market": "Deal by Aug 31?",
+   "yes": 0.018
+  },
+  {
+   "date": "2026-08-30",
+   "market": "Deal by Aug 31?",
+   "yes": 0.0025
+  },
+  {
+   "date": "2026-08-31",
+   "market": "Deal by Aug 31?",
+   "yes": 0.0025
+  },
+  {
+   "date": "2026-08-27",
+   "market": "Deal by Sep 30?",
+   "yes": 0.235
+  },
+  {
+   "date": "2026-08-28",
+   "market": "Deal by Sep 30?",
+   "yes": 0.235
+  },
+  {
+   "date": "2026-08-29",
+   "market": "Deal by Sep 30?",
+   "yes": 0.225
+  },
+  {
+   "date": "2026-08-30",
+   "market": "Deal by Sep 30?",
+   "yes": 0.225
+  },
+  {
+   "date": "2026-08-31",
+   "market": "Deal by Sep 30?",
+   "yes": 0.095
+  },
+  {
+   "date": "2026-09-01",
+   "market": "Deal by Sep 30?",
+   "yes": 0.095
+  },
+  {
+   "date": "2026-09-02",
+   "market": "Deal by Sep 30?",
+   "yes": 0.075
+  },
+  {
+   "date": "2026-09-03",
+   "market": "Deal by Sep 30?",
+   "yes": 0.055
+  },
+  {
+   "date": "2026-09-04",
+   "market": "Deal by Sep 30?",
+   "yes": 0.055
+  },
+  {
+   "date": "2026-09-05",
+   "market": "Deal by Sep 30?",
+   "yes": 0.055
+  },
+  {
+   "date": "2026-09-06",
+   "market": "Deal by Sep 30?",
+   "yes": 0.105
+  },
+  {
+   "date": "2026-09-07",
+   "market": "Deal by Sep 30?",
+   "yes": 0.105
+  },
+  {
+   "date": "2026-09-08",
+   "market": "Deal by Sep 30?",
+   "yes": 0.105
+  },
+  {
+   "date": "2026-09-09",
+   "market": "Deal by Sep 30?",
+   "yes": 0.155
+  },
+  {
+   "date": "2026-09-10",
+   "market": "Deal by Sep 30?",
+   "yes": 0.185
+  },
+  {
+   "date": "2026-09-11",
+   "market": "Deal by Sep 30?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-09-12",
+   "market": "Deal by Sep 30?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-09-13",
+   "market": "Deal by Sep 30?",
+   "yes": 0.22
+  },
+  {
+   "date": "2026-09-14",
+   "market": "Deal by Sep 30?",
+   "yes": 0.195
+  },
+  {
+   "date": "2026-09-15",
+   "market": "Deal by Sep 30?",
+   "yes": 0.23
+  },
+  {
+   "date": "2026-09-16",
+   "market": "Deal by Sep 30?",
+   "yes": 0.2
+  },
+  {
+   "date": "2026-09-17",
+   "market": "Deal by Sep 30?",
+   "yes": 0.2
+  },
+  {
+   "date": "2026-09-18",
+   "market": "Deal by Sep 30?",
+   "yes": 0.095
+  },
+  {
+   "date": "2026-09-19",
+   "market": "Deal by Sep 30?",
+   "yes": 0.095
+  },
+  {
+   "date": "2026-09-20",
+   "market": "Deal by Sep 30?",
+   "yes": 0.085
+  },
+  {
+   "date": "2026-09-21",
+   "market": "Deal by Sep 30?",
+   "yes": 0.085
+  },
+  {
+   "date": "2026-09-22",
+   "market": "Deal by Sep 30?",
+   "yes": 0.08
+  },
+  {
+   "date": "2026-09-23",
+   "market": "Deal by Sep 30?",
+   "yes": 0.065
+  },
+  {
+   "date": "2026-09-24",
+   "market": "Deal by Sep 30?",
+   "yes": 0.0375
+  },
+  {
+   "date": "2026-09-25",
+   "market": "Deal by Sep 30?",
+   "yes": 0.03
+  },
+  {
+   "date": "2026-09-26",
+   "market": "Deal by Sep 30?",
+   "yes": 0.03
+  },
+  {
+   "date": "2026-09-27",
+   "market": "Deal by Sep 30?",
+   "yes": 0.0305
+  },
+  {
+   "date": "2026-09-28",
+   "market": "Deal by Sep 30?",
+   "yes": 0.014
+  },
+  {
+   "date": "2026-09-29",
+   "market": "Deal by Sep 30?",
+   "yes": 0.0135
+  },
+  {
+   "date": "2026-09-30",
+   "market": "Deal by Sep 30?",
+   "yes": 0.0115
+  },
+  {
+   "date": "2026-08-27",
+   "market": "Deal by Oct 31?",
+   "yes": 0.565
+  },
+  {
+   "date": "2026-08-28",
+   "market": "Deal by Oct 31?",
+   "yes": 0.53
+  },
+  {
+   "date": "2026-08-29",
+   "market": "Deal by Oct 31?",
+   "yes": 0.445
+  },
+  {
+   "date": "2026-08-30",
+   "market": "Deal by Oct 31?",
+   "yes": 0.415
+  },
+  {
+   "date": "2026-08-31",
+   "market": "Deal by Oct 31?",
+   "yes": 0.145
+  },
+  {
+   "date": "2026-09-01",
+   "market": "Deal by Oct 31?",
+   "yes": 0.225
+  },
+  {
+   "date": "2026-09-02",
+   "market": "Deal by Oct 31?",
+   "yes": 0.215
+  },
+  {
+   "date": "2026-09-03",
+   "market": "Deal by Oct 31?",
+   "yes": 0.225
+  },
+  {
+   "date": "2026-09-04",
+   "market": "Deal by Oct 31?",
+   "yes": 0.285
+  },
+  {
+   "date": "2026-09-05",
+   "market": "Deal by Oct 31?",
+   "yes": 0.345
+  },
+  {
+   "date": "2026-09-06",
+   "market": "Deal by Oct 31?",
+   "yes": 0.335
+  },
+  {
+   "date": "2026-09-07",
+   "market": "Deal by Oct 31?",
+   "yes": 0.335
+  },
+  {
+   "date": "2026-09-08",
+   "market": "Deal by Oct 31?",
+   "yes": 0.33
+  },
+  {
+   "date": "2026-09-09",
+   "market": "Deal by Oct 31?",
+   "yes": 0.395
+  },
+  {
+   "date": "2026-09-10",
+   "market": "Deal by Oct 31?",
+   "yes": 0.345
+  },
+  {
+   "date": "2026-09-11",
+   "market": "Deal by Oct 31?",
+   "yes": 0.345
+  },
+  {
+   "date": "2026-09-12",
+   "market": "Deal by Oct 31?",
+   "yes": 0.345
+  },
+  {
+   "date": "2026-09-13",
+   "market": "Deal by Oct 31?",
+   "yes": 0.425
+  },
+  {
+   "date": "2026-09-14",
+   "market": "Deal by Oct 31?",
+   "yes": 0.395
+  },
+  {
+   "date": "2026-09-15",
+   "market": "Deal by Oct 31?",
+   "yes": 0.435
+  },
+  {
+   "date": "2026-09-16",
+   "market": "Deal by Oct 31?",
+   "yes": 0.435
+  },
+  {
+   "date": "2026-09-17",
+   "market": "Deal by Oct 31?",
+   "yes": 0.435
+  },
+  {
+   "date": "2026-09-18",
+   "market": "Deal by Oct 31?",
+   "yes": 0.285
+  },
+  {
+   "date": "2026-09-19",
+   "market": "Deal by Oct 31?",
+   "yes": 0.285
+  },
+  {
+   "date": "2026-09-20",
+   "market": "Deal by Oct 31?",
+   "yes": 0.285
+  },
+  {
+   "date": "2026-09-21",
+   "market": "Deal by Oct 31?",
+   "yes": 0.275
+  },
+  {
+   "date": "2026-09-22",
+   "market": "Deal by Oct 31?",
+   "yes": 0.265
+  },
+  {
+   "date": "2026-09-23",
+   "market": "Deal by Oct 31?",
+   "yes": 0.265
+  },
+  {
+   "date": "2026-09-24",
+   "market": "Deal by Oct 31?",
+   "yes": 0.155
+  },
+  {
+   "date": "2026-09-25",
+   "market": "Deal by Oct 31?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-09-26",
+   "market": "Deal by Oct 31?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-09-27",
+   "market": "Deal by Oct 31?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-09-28",
+   "market": "Deal by Oct 31?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-09-29",
+   "market": "Deal by Oct 31?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-09-30",
+   "market": "Deal by Oct 31?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-10-01",
+   "market": "Deal by Oct 31?",
+   "yes": 0.175
+  },
+  {
+   "date": "2026-10-02",
+   "market": "Deal by Oct 31?",
+   "yes": 0.155
+  },
+  {
+   "date": "2026-10-03",
+   "market": "Deal by Oct 31?",
+   "yes": 0.155
+  },
+  {
+   "date": "2026-10-04",
+   "market": "Deal by Oct 31?",
+   "yes": 0.155
+  },
+  {
+   "date": "2026-10-05",
+   "market": "Deal by Oct 31?",
+   "yes": 0.155
+  },
+  {
+   "date": "2026-10-06",
+   "market": "Deal by Oct 31?",
+   "yes": 0.095
+  },
+  {
+   "date": "2026-10-07",
+   "market": "Deal by Oct 31?",
+   "yes": 0.094
+  },
+  {
+   "date": "2026-10-08",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0955
+  },
+  {
+   "date": "2026-10-10",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0865
+  },
+  {
+   "date": "2026-10-11",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0865
+  },
+  {
+   "date": "2026-10-12",
+   "market": "Deal by Oct 31?",
+   "yes": 0.059
+  },
+  {
+   "date": "2026-10-13",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0685
+  },
+  {
+   "date": "2026-10-14",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0685
+  },
+  {
+   "date": "2026-10-16",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0705
+  },
+  {
+   "date": "2026-10-17",
+   "market": "Deal by Oct 31?",
+   "yes": 0.039
+  },
+  {
+   "date": "2026-10-19",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0515
+  },
+  {
+   "date": "2026-10-20",
+   "market": "Deal by Oct 31?",
+   "yes": 0.053
+  },
+  {
+   "date": "2026-10-21",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0525
+  },
+  {
+   "date": "2026-10-25",
+   "market": "Deal by Oct 31?",
+   "yes": 0.063
+  },
+  {
+   "date": "2026-10-28",
+   "market": "Deal by Oct 31?",
+   "yes": 0.045
+  },
+  {
+   "date": "2026-10-29",
+   "market": "Deal by Oct 31?",
+   "yes": 0.042
+  },
+  {
+   "date": "2026-10-30",
+   "market": "Deal by Oct 31?",
+   "yes": 0.0375
+  },
+  {
+   "date": "2026-10-02",
+   "market": "Deal by Nov 30?",
+   "yes": 0.32
+  },
+  {
+   "date": "2026-10-03",
+   "market": "Deal by Nov 30?",
+   "yes": 0.405
+  },
+  {
+   "date": "2026-10-04",
+   "market": "Deal by Nov 30?",
+   "yes": 0.305
+  },
+  {
+   "date": "2026-10-05",
+   "market": "Deal by Nov 30?",
+   "yes": 0.3
+  },
+  {
+   "date": "2026-10-06",
+   "market": "Deal by Nov 30?",
+   "yes": 0.28
+  },
+  {
+   "date": "2026-10-07",
+   "market": "Deal by Nov 30?",
+   "yes": 0.25
+  },
+  {
+   "date": "2026-10-10",
+   "market": "Deal by Nov 30?",
+   "yes": 0.265
+  },
+  {
+   "date": "2026-10-11",
+   "market": "Deal by Nov 30?",
+   "yes": 0.255
+  },
+  {
+   "date": "2026-10-12",
+   "market": "Deal by Nov 30?",
+   "yes": 0.26
+  },
+  {
+   "date": "2026-10-13",
+   "market": "Deal by Nov 30?",
+   "yes": 0.255
+  },
+  {
+   "date": "2026-10-14",
+   "market": "Deal by Nov 30?",
+   "yes": 0.255
+  },
+  {
+   "date": "2026-10-16",
+   "market": "Deal by Nov 30?",
+   "yes": 0.265
+  },
+  {
+   "date": "2026-10-17",
+   "market": "Deal by Nov 30?",
+   "yes": 0.255
+  },
+  {
+   "date": "2026-10-19",
+   "market": "Deal by Nov 30?",
+   "yes": 0.24
+  },
+  {
+   "date": "2026-10-20",
+   "market": "Deal by Nov 30?",
+   "yes": 0.24
+  },
+  {
+   "date": "2026-10-21",
+   "market": "Deal by Nov 30?",
+   "yes": 0.24
+  },
+  {
+   "date": "2026-10-25",
+   "market": "Deal by Nov 30?",
+   "yes": 0.38
+  },
+  {
+   "date": "2026-10-28",
+   "market": "Deal by Nov 30?",
+   "yes": 0.445
+  },
+  {
+   "date": "2026-10-29",
+   "market": "Deal by Nov 30?",
+   "yes": 0.445
+  },
+  {
+   "date": "2026-10-30",
+   "market": "Deal by Nov 30?",
+   "yes": 0.46
+  },
+  {
+   "date": "2026-11-02",
+   "market": "Deal by Nov 30?",
+   "yes": 0.415
+  },
+  {
+   "date": "2026-11-03",
+   "market": "Deal by Nov 30?",
+   "yes": 0.43
+  },
+  {
+   "date": "2026-11-04",
+   "market": "Deal by Nov 30?",
+   "yes": 0.32
+  },
+  {
+   "date": "2026-11-05",
+   "market": "Deal by Nov 30?",
+   "yes": 0.515
+  },
+  {
+   "date": "2026-11-06",
+   "market": "Deal by Nov 30?",
+   "yes": 0.445
+  },
+  {
+   "date": "2026-11-07",
+   "market": "Deal by Nov 30?",
+   "yes": 0.24
+  },
+  {
+   "date": "2026-11-09",
+   "market": "Deal by Nov 30?",
+   "yes": 0.36
+  },
+  {
+   "date": "2026-11-10",
+   "market": "Deal by Nov 30?",
+   "yes": 0.245
+  },
+  {
+   "date": "2026-11-11",
+   "market": "Deal by Nov 30?",
+   "yes": 0.245
+  },
+  {
+   "date": "2026-11-12",
+   "market": "Deal by Nov 30?",
+   "yes": 0.27
+  },
+  {
+   "date": "2026-11-13",
+   "market": "Deal by Nov 30?",
+   "yes": 0.265
+  },
+  {
+   "date": "2026-11-14",
+   "market": "Deal by Nov 30?",
+   "yes": 0.255
+  },
+  {
+   "date": "2026-11-16",
+   "market": "Deal by Nov 30?",
+   "yes": 0.26
+  },
+  {
+   "date": "2026-11-17",
+   "market": "Deal by Nov 30?",
+   "yes": 0.24
+  },
+  {
+   "date": "2026-11-18",
+   "market": "Deal by Nov 30?",
+   "yes": 0.205
+  },
+  {
+   "date": "2026-11-19",
+   "market": "Deal by Nov 30?",
+   "yes": 0.1
+  },
+  {
+   "date": "2026-11-20",
+   "market": "Deal by Nov 30?",
+   "yes": 0.105
+  },
+  {
+   "date": "2026-11-21",
+   "market": "Deal by Nov 30?",
+   "yes": 0.075
+  },
+  {
+   "date": "2026-11-22",
+   "market": "Deal by Nov 30?",
+   "yes": 0.0345
+  },
+  {
+   "date": "2026-11-23",
+   "market": "Deal by Nov 30?",
+   "yes": 0.0335
+  },
+  {
+   "date": "2026-11-24",
+   "market": "Deal by Nov 30?",
+   "yes": 0.0345
+  },
+  {
+   "date": "2026-11-25",
+   "market": "Deal by Nov 30?",
+   "yes": 0.0245
+  },
+  {
+   "date": "2026-11-26",
+   "market": "Deal by Nov 30?",
+   "yes": 0.006
+  },
+  {
+   "date": "2026-11-27",
+   "market": "Deal by Nov 30?",
+   "yes": 0.003
+  },
+  {
+   "date": "2026-11-28",
+   "market": "Deal by Nov 30?",
+   "yes": 0.003
+  },
+  {
+   "date": "2026-11-29",
+   "market": "Deal by Nov 30?",
+   "yes": 0.0025
+  },
+  {
+   "date": "2026-08-25",
+   "market": "Deal by Dec 31?",
+   "yes": 0.54
+  },
+  {
+   "date": "2026-08-26",
+   "market": "Deal by Dec 31?",
+   "yes": 0.905
+  },
+  {
+   "date": "2026-08-27",
+   "market": "Deal by Dec 31?",
+   "yes": 0.7
+  },
+  {
+   "date": "2026-08-28",
+   "market": "Deal by Dec 31?",
+   "yes": 0.84
+  },
+  {
+   "date": "2026-08-29",
+   "market": "Deal by Dec 31?",
+   "yes": 0.645
+  },
+  {
+   "date": "2026-08-30",
+   "market": "Deal by Dec 31?",
+   "yes": 0.625
+  },
+  {
+   "date": "2026-08-31",
+   "market": "Deal by Dec 31?",
+   "yes": 0.525
+  },
+  {
+   "date": "2026-09-01",
+   "market": "Deal by Dec 31?",
+   "yes": 0.525
+  },
+  {
+   "date": "2026-09-02",
+   "market": "Deal by Dec 31?",
+   "yes": 0.495
+  },
+  {
+   "date": "2026-09-03",
+   "market": "Deal by Dec 31?",
+   "yes": 0.485
+  },
+  {
+   "date": "2026-09-04",
+   "market": "Deal by Dec 31?",
+   "yes": 0.52
+  },
+  {
+   "date": "2026-09-05",
+   "market": "Deal by Dec 31?",
+   "yes": 0.605
+  },
+  {
+   "date": "2026-09-08",
+   "market": "Deal by Dec 31?",
+   "yes": 0.605
+  },
+  {
+   "date": "2026-09-09",
+   "market": "Deal by Dec 31?",
+   "yes": 0.705
+  },
+  {
+   "date": "2026-09-10",
+   "market": "Deal by Dec 31?",
+   "yes": 0.685
+  },
+  {
+   "date": "2026-09-11",
+   "market": "Deal by Dec 31?",
+   "yes": 0.73
+  },
+  {
+   "date": "2026-09-12",
+   "market": "Deal by Dec 31?",
+   "yes": 0.69
+  },
+  {
+   "date": "2026-09-13",
+   "market": "Deal by Dec 31?",
+   "yes": 0.705
+  },
+  {
+   "date": "2026-09-14",
+   "market": "Deal by Dec 31?",
+   "yes": 0.675
+  },
+  {
+   "date": "2026-09-15",
+   "market": "Deal by Dec 31?",
+   "yes": 0.685
+  },
+  {
+   "date": "2026-09-17",
+   "market": "Deal by Dec 31?",
+   "yes": 0.585
+  },
+  {
+   "date": "2026-09-18",
+   "market": "Deal by Dec 31?",
+   "yes": 0.48
+  },
+  {
+   "date": "2026-09-20",
+   "market": "Deal by Dec 31?",
+   "yes": 0.475
+  },
+  {
+   "date": "2026-09-21",
+   "market": "Deal by Dec 31?",
+   "yes": 0.46
+  },
+  {
+   "date": "2026-09-22",
+   "market": "Deal by Dec 31?",
+   "yes": 0.425
+  },
+  {
+   "date": "2026-09-23",
+   "market": "Deal by Dec 31?",
+   "yes": 0.44
+  },
+  {
+   "date": "2026-09-24",
+   "market": "Deal by Dec 31?",
+   "yes": 0.425
+  },
+  {
+   "date": "2026-09-25",
+   "market": "Deal by Dec 31?",
+   "yes": 0.41
+  },
+  {
+   "date": "2026-09-26",
+   "market": "Deal by Dec 31?",
+   "yes": 0.395
+  },
+  {
+   "date": "2026-09-28",
+   "market": "Deal by Dec 31?",
+   "yes": 0.425
+  },
+  {
+   "date": "2026-09-29",
+   "market": "Deal by Dec 31?",
+   "yes": 0.605
+  },
+  {
+   "date": "2026-09-30",
+   "market": "Deal by Dec 31?",
+   "yes": 0.57
+  },
+  {
+   "date": "2026-10-01",
+   "market": "Deal by Dec 31?",
+   "yes": 0.59
+  },
+  {
+   "date": "2026-10-02",
+   "market": "Deal by Dec 31?",
+   "yes": 0.455
+  },
+  {
+   "date": "2026-10-03",
+   "market": "Deal by Dec 31?",
+   "yes": 0.45
+  },
+  {
+   "date": "2026-10-04",
+   "market": "Deal by Dec 31?",
+   "yes": 0.435
+  },
+  {
+   "date": "2026-10-05",
+   "market": "Deal by Dec 31?",
+   "yes": 0.425
+  },
+  {
+   "date": "2026-10-06",
+   "market": "Deal by Dec 31?",
+   "yes": 0.395
+  },
+  {
+   "date": "2026-10-07",
+   "market": "Deal by Dec 31?",
+   "yes": 0.39
+  },
+  {
+   "date": "2026-10-08",
+   "market": "Deal by Dec 31?",
+   "yes": 0.34
+  },
+  {
+   "date": "2026-10-09",
+   "market": "Deal by Dec 31?",
+   "yes": 0.35
+  },
+  {
+   "date": "2026-10-10",
+   "market": "Deal by Dec 31?",
+   "yes": 0.405
+  },
+  {
+   "date": "2026-10-11",
+   "market": "Deal by Dec 31?",
+   "yes": 0.415
+  },
+  {
+   "date": "2026-10-12",
+   "market": "Deal by Dec 31?",
+   "yes": 0.405
+  },
+  {
+   "date": "2026-10-13",
+   "market": "Deal by Dec 31?",
+   "yes": 0.385
+  },
+  {
+   "date": "2026-10-14",
+   "market": "Deal by Dec 31?",
+   "yes": 0.375
+  },
+  {
+   "date": "2026-10-15",
+   "market": "Deal by Dec 31?",
+   "yes": 0.395
+  },
+  {
+   "date": "2026-10-16",
+   "market": "Deal by Dec 31?",
+   "yes": 0.405
+  },
+  {
+   "date": "2026-10-17",
+   "market": "Deal by Dec 31?",
+   "yes": 0.385
+  },
+  {
+   "date": "2026-10-18",
+   "market": "Deal by Dec 31?",
+   "yes": 0.415
+  },
+  {
+   "date": "2026-10-20",
+   "market": "Deal by Dec 31?",
+   "yes": 0.41
+  },
+  {
+   "date": "2026-10-21",
+   "market": "Deal by Dec 31?",
+   "yes": 0.39
+  },
+  {
+   "date": "2026-10-23",
+   "market": "Deal by Dec 31?",
+   "yes": 0.625
+  },
+  {
+   "date": "2026-10-24",
+   "market": "Deal by Dec 31?",
+   "yes": 0.66
+  },
+  {
+   "date": "2026-10-27",
+   "market": "Deal by Dec 31?",
+   "yes": 0.685
+  },
+  {
+   "date": "2026-10-28",
+   "market": "Deal by Dec 31?",
+   "yes": 0.645
+  },
+  {
+   "date": "2026-10-30",
+   "market": "Deal by Dec 31?",
+   "yes": 0.605
+  },
+  {
+   "date": "2026-10-31",
+   "market": "Deal by Dec 31?",
+   "yes": 0.545
+  },
+  {
+   "date": "2026-11-01",
+   "market": "Deal by Dec 31?",
+   "yes": 0.54
+  },
+  {
+   "date": "2026-11-02",
+   "market": "Deal by Dec 31?",
+   "yes": 0.545
+  },
+  {
+   "date": "2026-11-03",
+   "market": "Deal by Dec 31?",
+   "yes": 0.595
+  },
+  {
+   "date": "2026-11-04",
+   "market": "Deal by Dec 31?",
+   "yes": 0.53
+  },
+  {
+   "date": "2026-11-05",
+   "market": "Deal by Dec 31?",
+   "yes": 0.675
+  },
+  {
+   "date": "2026-11-06",
+   "market": "Deal by Dec 31?",
+   "yes": 0.515
+  },
+  {
+   "date": "2026-11-07",
+   "market": "Deal by Dec 31?",
+   "yes": 0.58
+  },
+  {
+   "date": "2026-11-08",
+   "market": "Deal by Dec 31?",
+   "yes": 0.51
+  },
+  {
+   "date": "2026-11-09",
+   "market": "Deal by Dec 31?",
+   "yes": 0.395
+  },
+  {
+   "date": "2026-11-10",
+   "market": "Deal by Dec 31?",
+   "yes": 0.325
+  },
+  {
+   "date": "2026-11-11",
+   "market": "Deal by Dec 31?",
+   "yes": 0.345
+  },
+  {
+   "date": "2026-11-12",
+   "market": "Deal by Dec 31?",
+   "yes": 0.39
+  },
+  {
+   "date": "2026-11-13",
+   "market": "Deal by Dec 31?",
+   "yes": 0.385
+  },
+  {
+   "date": "2026-11-14",
+   "market": "Deal by Dec 31?",
+   "yes": 0.325
+  },
+  {
+   "date": "2026-11-16",
+   "market": "Deal by Dec 31?",
+   "yes": 0.375
+  },
+  {
+   "date": "2026-11-17",
+   "market": "Deal by Dec 31?",
+   "yes": 0.355
+  },
+  {
+   "date": "2026-11-18",
+   "market": "Deal by Dec 31?",
+   "yes": 0.35
+  },
+  {
+   "date": "2026-11-19",
+   "market": "Deal by Dec 31?",
+   "yes": 0.27
+  },
+  {
+   "date": "2026-11-20",
+   "market": "Deal by Dec 31?",
+   "yes": 0.295
+  },
+  {
+   "date": "2026-11-21",
+   "market": "Deal by Dec 31?",
+   "yes": 0.29
+  },
+  {
+   "date": "2026-11-22",
+   "market": "Deal by Dec 31?",
+   "yes": 0.29
+  },
+  {
+   "date": "2026-11-23",
+   "market": "Deal by Dec 31?",
+   "yes": 0.285
+  },
+  {
+   "date": "2026-11-24",
+   "market": "Deal by Dec 31?",
+   "yes": 0.305
+  },
+  {
+   "date": "2026-11-25",
+   "market": "Deal by Dec 31?",
+   "yes": 0.29
+  },
+  {
+   "date": "2026-11-26",
+   "market": "Deal by Dec 31?",
+   "yes": 0.25
+  },
+  {
+   "date": "2026-11-27",
+   "market": "Deal by Dec 31?",
+   "yes": 0.295
+  },
+  {
+   "date": "2026-11-28",
+   "market": "Deal by Dec 31?",
+   "yes": 0.235
+  },
+  {
+   "date": "2026-11-29",
+   "market": "Deal by Dec 31?",
+   "yes": 0.235
+  },
+  {
+   "date": "2026-12-01",
+   "market": "Deal by Dec 31?",
+   "yes": 0.24
+  },
+  {
+   "date": "2026-12-02",
+   "market": "Deal by Dec 31?",
+   "yes": 0.215
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "snapshot_2026-12-02.json (Polymarket Gamma/CLOB and Kalshi Trade API, pulled 2026-12-02T03:02:25Z)"
+  },
+  {
+   "label": "Note",
+   "value": "Daily prices-history points (mid/last), not executable asks."
+  }
+ ]
+}

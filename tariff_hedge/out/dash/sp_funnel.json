@@ -1,0 +1,28 @@
+{
+ "rows": [
+  {
+   "date": "2026-11-25",
+   "under_1": 192,
+   "after_fees": 39,
+   "after_rounding": 25
+  },
+  {
+   "date": "2026-11-30",
+   "under_1": 182,
+   "after_fees": 50,
+   "after_rounding": 42
+  },
+  {
+   "date": "2026-12-01",
+   "under_1": 145,
+   "after_fees": 4,
+   "after_rounding": 2
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "Our live S&P recorder, 10-second reads, 2,259 to 2,337 reads a day"
+  }
+ ]
+}

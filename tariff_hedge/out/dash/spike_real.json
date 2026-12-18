@@ -1,0 +1,32 @@
+{
+ "rows": [
+  {
+   "market": "Deal by Oct 31?",
+   "spike_days": 1,
+   "no_on_spikes": 0.655,
+   "no_all_days": 0.796
+  },
+  {
+   "market": "Deal by Nov 30?",
+   "spike_days": 5,
+   "no_on_spikes": 0.551,
+   "no_all_days": 0.765
+  },
+  {
+   "market": "Deal by Dec 31?",
+   "spike_days": 12,
+   "no_on_spikes": 0.352,
+   "no_all_days": 0.54
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "snapshot_2026-12-02.json, pulled 2026-12-02T03:02:25Z"
+  },
+  {
+   "label": "Rule",
+   "value": "Spike day: Yes at least 8c above its 5-day average"
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "note": "Cheapest basket = least you could pay for contracts that pay at least $1 at every close. Dollars = most guaranteed profit in whole contracts at the sizes shown, exact fees replayed.",
+ "days": [
+  {
+   "day": "2026-11-25",
+   "reads": 2259,
+   "previous_close": 7201.09,
+   "polymarket_standing_share": 0.55,
+   "kalshi": {
+    "reads": 2259,
+    "cheapest_ever_before_fees": 0.96,
+    "cheapest_ever_at_et": "13:20:30",
+    "cheapest_ever_legs": {
+     "T7149.9999 NO": 1.0,
+     "T7274.9999 YES": 1.0,
+     "B7212 rng YES": 1.0,
+     "B7237 rng YES": 1.0,
+     "B7187 rng YES": 1.0,
+     "B7162 rng YES": 1.0,
+     "B7262 rng YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.008,
+    "reads_under_1_before_fees": 153,
+    "reads_under_1_with_fees": 5,
+    "status_counts": {
+     "no profitable basket": 2255,
+     "verified candidate": 3,
+     "no verified candidate": 1
+    },
+    "best_verified_dollars": 0.08,
+    "reads_where_quotes_contradict": 85,
+    "median_higher_odds_band": 0.0572
+   },
+   "all": {
+    "reads": 1242,
+    "cheapest_ever_before_fees": 0.965,
+    "cheapest_ever_at_et": "15:53:20",
+    "cheapest_ever_legs": {
+     "T7174.9999 YES": 0.5,
+     "B7187 rng NO": 0.5,
+     "Poly Up NO": 0.5
+    },
+    "median_cheapest_before_fees": 1.005,
+    "reads_under_1_before_fees": 192,
+    "reads_under_1_with_fees": 39,
+    "status_counts": {
+     "no profitable basket": 1204,
+     "verified candidate": 25,
+     "no verified candidate": 13
+    },
+    "best_verified_dollars": 22.4115,
+    "reads_where_quotes_contradict": 106,
+    "median_higher_odds_band": 0.0204
+   },
+   "polymarket_narrows_band": {
+    "paired_reads": 1136,
+    "median_points": 1.28
+   }
+  },
+  {
+   "day": "2026-11-27",
+   "reads": 0
+  },
+  {
+   "day": "2026-11-30",
+   "reads": 2337,
+   "previous_close": 7297.49,
+   "polymarket_standing_share": 0.846,
+   "kalshi": {
+    "reads": 2337,
+    "cheapest_ever_before_fees": 0.98,
+    "cheapest_ever_at_et": "15:10:00",
+    "cheapest_ever_legs": {
+     "T7349.9999 YES": 1.0,
+     "T7324.9999 NO": 1.0,
+     "B7337 rng YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 84,
+    "reads_under_1_with_fees": 4,
+    "status_counts": {
+     "no profitable basket": 2333,
+     "no verified candidate": 3,
+     "verified candidate": 1
+    },
+    "best_verified_dollars": 0.22,
+    "reads_where_quotes_contradict": 4,
+    "median_higher_odds_band": 0.0478
+   },
+   "all": {
+    "reads": 1977,
+    "cheapest_ever_before_fees": 0.98,
+    "cheapest_ever_at_et": "10:14:10",
+    "cheapest_ever_legs": {
+     "T7299.9999 NO": 1.0,
+     "Poly Up YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.005,
+    "reads_under_1_before_fees": 182,
+    "reads_under_1_with_fees": 50,
+    "status_counts": {
+     "no profitable basket": 1932,
+     "verified candidate": 42,
+     "no verified candidate": 3
+    },
+    "best_verified_dollars": 0.5239,
+    "reads_where_quotes_contradict": 50,
+    "median_higher_odds_band": 0.0334
+   },
+   "polymarket_narrows_band": {
+    "paired_reads": 1927,
+    "median_points": 1.33
+   }
+  },
+  {
+   "day": "2026-12-01",
+   "reads": 2337,
+   "previous_close": 7344.73,
+   "polymarket_standing_share": 0.89,
+   "kalshi": {
+    "reads": 2337,
+    "cheapest_ever_before_fees": 0.95,
+    "cheapest_ever_at_et": "15:55:40",
+    "cheapest_ever_legs": {
+     "T7399.9999 YES": 1.0,
+     "B7412 rng NO": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 65,
+    "reads_under_1_with_fees": 5,
+    "status_counts": {
+     "no profitable basket": 2332,
+     "verified candidate": 3,
+     "no verified candidate": 2
+    },
+    "best_verified_dollars": 7.07,
+    "reads_where_quotes_contradict": 65,
+    "median_higher_odds_band": 0.032
+   },
+   "all": {
+    "reads": 2080,
+    "cheapest_ever_before_fees": 0.97,
+    "cheapest_ever_at_et": "10:50:40",
+    "cheapest_ever_legs": {
+     "T7374.9999 YES": 1.0,
+     "T7349.9999 NO": 1.0,
+     "B7362 rng YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.006,
+    "reads_under_1_before_fees": 145,
+    "reads_under_1_with_fees": 4,
+    "status_counts": {
+     "no profitable basket": 2076,
+     "no verified candidate": 2,
+     "verified candidate": 2
+    },
+    "best_verified_dollars": 2.1,
+    "reads_where_quotes_contradict": 55,
+    "median_higher_odds_band": 0.0147
+   },
+   "polymarket_narrows_band": {
+    "paired_reads": 2025,
+    "median_points": 1.39
+   }
+  },
+  {
+   "day": "2026-12-02",
+   "reads": 2337,
+   "previous_close": 7404.2,
+   "polymarket_standing_share": 0.825,
+   "kalshi": {
+    "reads": 2337,
+    "cheapest_ever_before_fees": 0.96,
+    "cheapest_ever_at_et": "14:07:10",
+    "cheapest_ever_legs": {
+     "T7449.9999 YES": 1.0,
+     "T7424.9999 NO": 1.0,
+     "B7437 rng YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 96,
+    "reads_under_1_with_fees": 4,
+    "status_counts": {
+     "no profitable basket": 2333,
+     "no verified candidate": 2,
+     "verified candidate": 2
+    },
+    "best_verified_dollars": 0.04,
+    "reads_where_quotes_contradict": 4,
+    "median_higher_odds_band": 0.1155
+   },
+   "all": {
+    "reads": 1928,
+    "cheapest_ever_before_fees": 0.91,
+    "cheapest_ever_at_et": "15:57:10",
+    "cheapest_ever_legs": {
+     "T7404.9999 NO": 1.0,
+     "Poly Up YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 129,
+    "reads_under_1_with_fees": 19,
+    "status_counts": {
+     "no profitable basket": 1913,
+     "verified candidate": 14,
+     "no verified candidate": 1
+    },
+    "best_verified_dollars": 0.6522,
+    "reads_where_quotes_contradict": 19,
+    "median_higher_odds_band": 0.0517
+   },
+   "polymarket_narrows_band": {
+    "paired_reads": 1909,
+    "median_points": 6.02
+   }
+  },
+  {
+   "day": "2026-12-03",
+   "reads": 2337,
+   "previous_close": 7401.26,
+   "polymarket_standing_share": 0.809,
+   "kalshi": {
+    "reads": 2337,
+    "cheapest_ever_before_fees": 0.8,
+    "cheapest_ever_at_et": "15:55:10",
+    "cheapest_ever_legs": {
+     "T7399.9999 NO": 1.0,
+     "B7387 rng NO": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 112,
+    "reads_under_1_with_fees": 11,
+    "status_counts": {
+     "no profitable basket": 2328,
+     "verified candidate": 7,
+     "no verified candidate": 2
+    },
+    "best_verified_dollars": 37.76,
+    "reads_where_quotes_contradict": 11,
+    "median_higher_odds_band": 0.1398
+   },
+   "all": {
+    "reads": 1890,
+    "cheapest_ever_before_fees": 0.8,
+    "cheapest_ever_at_et": "15:55:10",
+    "cheapest_ever_legs": {
+     "T7399.9999 NO": 1.0,
+     "B7387 rng NO": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 118,
+    "reads_under_1_with_fees": 15,
+    "status_counts": {
+     "no profitable basket": 1877,
+     "verified candidate": 9,
+     "no verified candidate": 4
+    },
+    "best_verified_dollars": 37.76,
+    "reads_where_quotes_contradict": 15,
+    "median_higher_odds_band": 0.08
+   },
+   "polymarket_narrows_band": {
+    "paired_reads": 1875,
+    "median_points": 4.55
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "reads": 2337,
+   "previous_close": 7405.98,
+   "polymarket_standing_share": 0.838,
+   "kalshi": {
+    "reads": 2337,
+    "cheapest_ever_before_fees": 0.85,
+    "cheapest_ever_at_et": "15:55:10",
+    "cheapest_ever_legs": {
+     "T7299.9999 YES": 1.0,
+     "B7312 rng NO": 1.0
+    },
+    "median_cheapest_before_fees": 1.0067,
+    "reads_under_1_before_fees": 236,
+    "reads_under_1_with_fees": 10,
+    "status_counts": {
+     "no profitable basket": 2327,
+     "verified candidate": 7,
+     "no verified candidate": 3
+    },
+    "best_verified_dollars": 5027.89,
+    "reads_where_quotes_contradict": 66,
+    "median_higher_odds_band": 0.0214
+   },
+   "all": {
+    "reads": 1959,
+    "cheapest_ever_before_fees": 0.85,
+    "cheapest_ever_at_et": "15:55:10",
+    "cheapest_ever_legs": {
+     "T7299.9999 YES": 1.0,
+     "B7312 rng NO": 1.0
+    },
+    "median_cheapest_before_fees": 1.004,
+    "reads_under_1_before_fees": 259,
+    "reads_under_1_with_fees": 48,
+    "status_counts": {
+     "no profitable basket": 1913,
+     "no verified candidate": 26,
+     "verified candidate": 20
+    },
+    "best_verified_dollars": 5027.89,
+    "reads_where_quotes_contradict": 93,
+    "median_higher_odds_band": 0.0107
+   },
+   "polymarket_narrows_band": {
+    "paired_reads": 1866,
+    "median_points": 0.79
+   }
+  },
+  {
+   "day": "2026-12-07",
+   "reads": 2337,
+   "previous_close": 7297.07,
+   "polymarket_standing_share": 0.9,
+   "kalshi": {
+    "reads": 2337,
+    "cheapest_ever_before_fees": 0.94,
+    "cheapest_ever_at_et": "15:50:20",
+    "cheapest_ever_legs": {
+     "T7249.9999 YES": 1.0,
+     "T7224.9999 NO": 1.0,
+     "B7237 rng YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 122,
+    "reads_under_1_with_fees": 7,
+    "status_counts": {
+     "no profitable basket": 2330,
+     "verified candidate": 5,
+     "no verified candidate": 2
+    },
+    "best_verified_dollars": 267.16,
+    "reads_where_quotes_contradict": 65,
+    "median_higher_odds_band": 0.0214
+   },
+   "all": {
+    "reads": 2103,
+    "cheapest_ever_before_fees": 0.94,
+    "cheapest_ever_at_et": "15:50:20",
+    "cheapest_ever_legs": {
+     "T7249.9999 YES": 1.0,
+     "T7224.9999 NO": 1.0,
+     "B7237 rng YES": 1.0
+    },
+    "median_cheapest_before_fees": 1.01,
+    "reads_under_1_before_fees": 131,
+    "reads_under_1_with_fees": 8,
+    "status_counts": {
+     "no profitable basket": 2097,
+     "verified candidate": 4,
+     "no verified candidate": 2
+    },
+    "best_verified_dollars": 267.16,
+    "reads_where_quotes_contradict": 54,
+    "median_higher_odds_band": 0.0157
+   },
+   "polymarket_narrows_band": {
+    "paired_reads": 2049,
+    "median_points": 0.56
+   }
+  }
+ ]
+}

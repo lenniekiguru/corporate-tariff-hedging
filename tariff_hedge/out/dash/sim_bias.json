@@ -1,0 +1,64 @@
+{
+ "rows": [
+  {
+   "markets": "Priced fairly",
+   "strategy": "No hedge",
+   "key": "none",
+   "mean_cost": 34343
+  },
+  {
+   "markets": "Priced fairly",
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "mean_cost": 34365
+  },
+  {
+   "markets": "Priced fairly",
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "mean_cost": 34707
+  },
+  {
+   "markets": "Priced fairly",
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "mean_cost": 32237
+  },
+  {
+   "markets": "Overpricing deals by 50%",
+   "strategy": "No hedge",
+   "key": "none",
+   "mean_cost": 34343
+  },
+  {
+   "markets": "Overpricing deals by 50%",
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "mean_cost": 32732
+  },
+  {
+   "markets": "Overpricing deals by 50%",
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "mean_cost": 28857
+  },
+  {
+   "markets": "Overpricing deals by 50%",
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "mean_cost": 26864
+  }
+ ],
+ "meta": [
+  {
+   "label": "Model",
+   "value": "20,000 seasons, 5 months, deal chance 15% a month, $10k duty a month, price noise calibrated to the deal markets (AR(1) on logit, phi 0.4, sigma 0.35), $10k cap per market"
+  },
+  {
+   "label": "sim.py",
+   "value": "\"\"\"Monte Carlo strategy lab: how often does each tariff hedge succeed?\n\nModel (one tariff season, T months, daily steps):\n- A deal ends the tariff at a random time with monthly probability h (exponential\n  arrival). Until then the importer pays duty D a month.\n- Polymarket lists \"deal by end of month j?\" for j = 1..T. Its fair Yes price on day t\n  is 1 - exp(-lam_m (end_j - t)), where lam_m is the market's hazard (bias = lam_m / lam).\n- Prices are noisy: logit(price) = logit(fair) + e_t, with e_t an AR(1) shock shared by\n  all months, phi = 0.4 and sigma = 0.35. That matches the deal markets' daily logit moves\n  (sd 0.415, lag-1 autocorrelation of changes -0.3; spikes of 8c+ fell 12c on average\n  within 3 days, in 9 of 14 cases).\n- Buying \"No\" costs 1 - Yes + 1c plus the 0.01 taker fee. A maker order fills at\n  1 - Yes - 0.5c with probability 0.7 a day, no fee.\n- Capacity: at most `cap` dollars per market (10% of a typical market's lifetime volume).\n\nStrategies:\n  none     no hedge\n  roll     $budget on \"No deal by end of this month\" at each month start\n  long     one \"No deal by end of month T\", sized to pay T*D, bought day 0\n  ladder   D contracts of each \"No deal by end of month j\" on day 0 (the LP's answer:\n           payout matches the duty already paid whenever the deal comes)\n  timed    the ladder bought in chunks on spike days in the first 10 days (Yes 8c+ above\n           its 5-day mean), the rest on day 10\n  maker    timed, with maker orders\n\"\"\"\nfrom __future__ import annotations\n\nimport numpy as np\n\nSTRATS = [\"none\", \"roll\", \"long\", \"ladder\", \"timed\", \"maker\"]\nLABELS = {\"none\": \"No hedge\", \"roll\": \"Monthly roll ($5k a month)\", \"long\": \"One long contract\",\n          \"ladder\": \"LP ladder\", \"timed\": \"Ladder + buy on spikes\", \"maker\": \"Ladder + spikes + limit orders\"}\n\n\ndef _expit(x):\n    return 1 / (1 + np.exp(-x))\n\n\ndef _logit(p):\n    p = np.clip(p, 1e-4, 1 - 1e-4)\n    return np.log(p / (1 - p))\n\n\ndef simulate(n=20_000, months=5, h=0.15, bias=1.0, D=10_000, budget=5_000, cap=10_000,\n             phi=0.4, sigma=0.35, slip=0.01, fee=0.01, spike=0.08, window=10, maker_fill=0.7, seed=7):\n    rng = np.random.default_rng(seed)\n    days = 30 * months\n    lam = -np.log(1 - h) / 30\n    lam_m = lam * bias\n    tau = rng.exponential(1 / lam, n)                      # deal day\n    ends = 30 * np.arange(1, months + 1)                   # market expiries\n    # shared AR(1) noise path\n    e = np.zeros((n, days + 1))\n    eps = rng.normal(0, sigma, (n, days + 1))\n    e[:, 0] = eps[:, 0] / np.sqrt(1 - phi ** 2)\n    for t in range(1, days + 1):\n        e[:, t] = phi * e[:, t - 1] + eps[:, t]\n\n    def yes_price(j, t):\n        fair = 1 - np.exp(-lam_m * np.maximum(ends[j] - t, 0.01))\n        return _expit(_logit(fair) + e[:, t])\n\n    def taker_cost(no):\n        return no + slip + fee * no * (1 - no)\n\n    duty = D * np.minimum(tau, days) / 30\n    pays = {j: (tau > ends[j]).astype(float) for j in range(months)}\n    res = {s: {\"premium\": np.zeros(n), \"payout\": np.zeros(n)} for s in STRATS}\n\n    # roll: each month start, if no deal yet, spend `budget` on that month's \"No\"\n    for j in range(months):\n        t0 = 30 * j\n        alive = tau > t0\n        c = taker_cost(1 - yes_price(j, t0))\n        stake = np.minimum(budget, cap)\n        q = stake / c\n        res[\"roll\"][\"premium\"] += alive * stake\n        res[\"roll\"][\"payout\"] += alive * q * pays[j]\n\n    # long: pay T*D if no deal by month T\n    c = taker_cost(1 - yes_price(months - 1, 0))\n    q = np.minimum(months * D, cap / c)\n    res[\"long\"][\"premium\"] += q * c\n    res[\"long\"][\"payout\"] += q * pays[months - 1]\n\n    # ladder: D contracts of every month's \"No\" on day 0 (capped)\n    for j in range(months):\n        c = taker_cost(1 - yes_price(j, 0))\n        q = np.minimum(D, cap / c)\n        res[\"ladder\"][\"premium\"] += q * c\n        res[\"ladder\"][\"payout\"] += q * pays[j]\n\n    # timed and maker: buy the ladder in chunks on spike days within the window\n    for strat in (\"timed\", \"maker\"):\n        for j in range(months):\n            target = np.full(n, float(D))\n            bought = np.zeros(n); spent = np.zeros(n)\n            hist = [yes_price(j, t) for t in range(window + 1)]\n            for t in range(window + 1):\n                y = hist[t]\n                alive = tau > t\n                ref = np.mean(hist[max(0, t - 5):t], axis=0) if t >= 1 else y\n                signal = (y - ref >= spike) & alive\n                last = (t == window) & alive\n                want = np.where(last, target - bought, np.where(signal, np.minimum(target / 2, target - bought), 0))\n                if strat == \"maker\":\n                    filled = rng.random(n) < maker_fill\n                    px_m = np.maximum(0.01, 1 - y - 0.005)\n                    px = np.where(filled | ~last, px_m, taker_cost(1 - y))\n                    want = np.where(filled | last, want, 0)\n                else:\n                    px = taker_cost(1 - y)\n                    if t == window:\n                        pass\n                room = np.maximum(0, cap - spent) / px\n                q = np.minimum(want, room)\n                bought += q; spent += q * px\n            res[strat][\"premium\"] += spent\n            res[strat][\"payout\"] += bought * pays[j]\n\n    out = {}\n    base = duty\n    for s in STRATS:\n        net = duty + res[s][\"premium\"] - res[s][\"payout\"]\n        cover = np.divide(res[s][\"payout\"], duty, out=np.zeros(n), where=duty > 0)\n        out[s] = {\n            \"label\": LABELS[s],\n            \"mean_cost\": float(net.mean()), \"sd_cost\": float(net.std()),\n            \"p05\": float(np.percentile(net, 5)), \"p95\": float(np.percentile(net, 95)),\n            \"worst\": float(net.max()),\n            \"mean_premium\": float(res[s][\"premium\"].mean()),\n            \"p_payout\": float((res[s][\"payout\"] > 0).mean()),\n            \"p_cover_half\": float((cover >= 0.5).mean()),\n            \"p_beats_no_hedge_when_tariff_lasts\": float(((net < base) & (tau > 60)).mean() / max((tau > 60).mean(), 1e-9)),\n            \"variance_cut\": float(1 - net.var() / base.var()) if s != \"none\" else 0.0,\n        }\n    out[\"_meta\"] = {\"n\": n, \"months\": months, \"h\": h, \"bias\": bias, \"D\": D, \"budget\": budget, \"cap\": cap,\n                    \"phi\": phi, \"sigma\": sigma, \"p_no_deal_all_season\": float((tau > days).mean())}\n    return out, (duty, res, tau)\n\n\ndef grid(**kw):\n    rows = []\n    for h in [0.05, 0.10, 0.15, 0.25, 0.35]:\n        for bias in [1.0, 1.5]:\n            r, _ = simulate(h=h, bias=bias, **kw)\n            for s in STRATS:\n                rows.append({\"h\": h, \"bias\": bias, \"strategy\": r[s][\"label\"], \"key\": s,\n                             \"mean_cost\": round(r[s][\"mean_cost\"]), \"p95\": round(r[s][\"p95\"]),\n                             \"variance_cut\": round(r[s][\"variance_cut\"], 3)})\n    return rows\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}

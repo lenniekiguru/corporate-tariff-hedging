@@ -1,0 +1,1096 @@
+{
+ "rows": [
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 20000,
+   "p_over": 0.7267
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 21000,
+   "p_over": 0.7144
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 22000,
+   "p_over": 0.7025
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 23000,
+   "p_over": 0.6914
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 24000,
+   "p_over": 0.6789
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 25000,
+   "p_over": 0.6686
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 26000,
+   "p_over": 0.6573
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 27000,
+   "p_over": 0.6466
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 28000,
+   "p_over": 0.6354
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 29000,
+   "p_over": 0.6256
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 30000,
+   "p_over": 0.6161
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 31000,
+   "p_over": 0.6071
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 32000,
+   "p_over": 0.5966
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 33000,
+   "p_over": 0.5874
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 34000,
+   "p_over": 0.5773
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 35000,
+   "p_over": 0.567
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 36000,
+   "p_over": 0.5576
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 37000,
+   "p_over": 0.5485
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 38000,
+   "p_over": 0.5402
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 39000,
+   "p_over": 0.5324
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 40000,
+   "p_over": 0.5243
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 41000,
+   "p_over": 0.5144
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 42000,
+   "p_over": 0.5058
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 43000,
+   "p_over": 0.4974
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 44000,
+   "p_over": 0.4897
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 45000,
+   "p_over": 0.4821
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 46000,
+   "p_over": 0.4755
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 47000,
+   "p_over": 0.4694
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 48000,
+   "p_over": 0.4615
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 49000,
+   "p_over": 0.4541
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 50000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 51000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 52000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 53000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 54000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "No hedge",
+   "key": "none",
+   "cost": 55000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 20000,
+   "p_over": 0.7759
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 21000,
+   "p_over": 0.7624
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 22000,
+   "p_over": 0.7514
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 23000,
+   "p_over": 0.7395
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 24000,
+   "p_over": 0.7199
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 25000,
+   "p_over": 0.7056
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 26000,
+   "p_over": 0.6945
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 27000,
+   "p_over": 0.6828
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 28000,
+   "p_over": 0.6711
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 29000,
+   "p_over": 0.66
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 30000,
+   "p_over": 0.6493
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 31000,
+   "p_over": 0.6384
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 32000,
+   "p_over": 0.6273
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 33000,
+   "p_over": 0.6132
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 34000,
+   "p_over": 0.6009
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 35000,
+   "p_over": 0.591
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 36000,
+   "p_over": 0.5821
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 37000,
+   "p_over": 0.5718
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 38000,
+   "p_over": 0.5612
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 39000,
+   "p_over": 0.5528
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 40000,
+   "p_over": 0.544
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 41000,
+   "p_over": 0.5352
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 42000,
+   "p_over": 0.5232
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 43000,
+   "p_over": 0.5093
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 44000,
+   "p_over": 0.4877
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 45000,
+   "p_over": 0.4088
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 46000,
+   "p_over": 0.2006
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 47000,
+   "p_over": 0.044
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 48000,
+   "p_over": 0.0266
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 49000,
+   "p_over": 0.0198
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 50000,
+   "p_over": 0.0115
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 51000,
+   "p_over": 0.0054
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 52000,
+   "p_over": 0.0008
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 53000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 54000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "Monthly roll ($5k a month)",
+   "key": "roll",
+   "cost": 55000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 20000,
+   "p_over": 0.8511
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 21000,
+   "p_over": 0.836
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 22000,
+   "p_over": 0.8208
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 23000,
+   "p_over": 0.8066
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 24000,
+   "p_over": 0.7919
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 25000,
+   "p_over": 0.7772
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 26000,
+   "p_over": 0.7619
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 27000,
+   "p_over": 0.7452
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 28000,
+   "p_over": 0.729
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 29000,
+   "p_over": 0.7115
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 30000,
+   "p_over": 0.6922
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 31000,
+   "p_over": 0.6677
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 32000,
+   "p_over": 0.6437
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 33000,
+   "p_over": 0.6175
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 34000,
+   "p_over": 0.5869
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 35000,
+   "p_over": 0.5538
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 36000,
+   "p_over": 0.5135
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 37000,
+   "p_over": 0.4708
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 38000,
+   "p_over": 0.4218
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 39000,
+   "p_over": 0.3698
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 40000,
+   "p_over": 0.3144
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 41000,
+   "p_over": 0.265
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 42000,
+   "p_over": 0.216
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 43000,
+   "p_over": 0.1769
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 44000,
+   "p_over": 0.1464
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 45000,
+   "p_over": 0.125
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 46000,
+   "p_over": 0.1122
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 47000,
+   "p_over": 0.1026
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 48000,
+   "p_over": 0.094
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 49000,
+   "p_over": 0.0862
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 50000,
+   "p_over": 0.0781
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 51000,
+   "p_over": 0.0683
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 52000,
+   "p_over": 0.0596
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 53000,
+   "p_over": 0.0512
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 54000,
+   "p_over": 0.0435
+  },
+  {
+   "strategy": "One long contract",
+   "key": "long",
+   "cost": 55000,
+   "p_over": 0.036
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 20000,
+   "p_over": 0.999
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 21000,
+   "p_over": 0.9978
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 22000,
+   "p_over": 0.9957
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 23000,
+   "p_over": 0.9919
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 24000,
+   "p_over": 0.9867
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 25000,
+   "p_over": 0.9778
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 26000,
+   "p_over": 0.9615
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 27000,
+   "p_over": 0.9384
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 28000,
+   "p_over": 0.9092
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 29000,
+   "p_over": 0.8729
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 30000,
+   "p_over": 0.8233
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 31000,
+   "p_over": 0.766
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 32000,
+   "p_over": 0.697
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 33000,
+   "p_over": 0.6202
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 34000,
+   "p_over": 0.5416
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 35000,
+   "p_over": 0.4631
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 36000,
+   "p_over": 0.3876
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 37000,
+   "p_over": 0.316
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 38000,
+   "p_over": 0.2545
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 39000,
+   "p_over": 0.1998
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 40000,
+   "p_over": 0.1542
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 41000,
+   "p_over": 0.1168
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 42000,
+   "p_over": 0.084
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 43000,
+   "p_over": 0.058
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 44000,
+   "p_over": 0.0397
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 45000,
+   "p_over": 0.0237
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 46000,
+   "p_over": 0.0148
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 47000,
+   "p_over": 0.0081
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 48000,
+   "p_over": 0.0037
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 49000,
+   "p_over": 0.0013
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 50000,
+   "p_over": 0.0007
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 51000,
+   "p_over": 0.0002
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 52000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 53000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 54000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "LP ladder",
+   "key": "ladder",
+   "cost": 55000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 20000,
+   "p_over": 0.9569
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 21000,
+   "p_over": 0.9556
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 22000,
+   "p_over": 0.9538
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 23000,
+   "p_over": 0.9518
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 24000,
+   "p_over": 0.9468
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 25000,
+   "p_over": 0.9381
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 26000,
+   "p_over": 0.9219
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 27000,
+   "p_over": 0.8935
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 28000,
+   "p_over": 0.8506
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 29000,
+   "p_over": 0.7925
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 30000,
+   "p_over": 0.7159
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 31000,
+   "p_over": 0.6315
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 32000,
+   "p_over": 0.5499
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 33000,
+   "p_over": 0.4733
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 34000,
+   "p_over": 0.4027
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 35000,
+   "p_over": 0.3343
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 36000,
+   "p_over": 0.2748
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 37000,
+   "p_over": 0.2187
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 38000,
+   "p_over": 0.1703
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 39000,
+   "p_over": 0.1231
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 40000,
+   "p_over": 0.0881
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 41000,
+   "p_over": 0.0614
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 42000,
+   "p_over": 0.0406
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 43000,
+   "p_over": 0.0272
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 44000,
+   "p_over": 0.0171
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 45000,
+   "p_over": 0.0112
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 46000,
+   "p_over": 0.0072
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 47000,
+   "p_over": 0.0043
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 48000,
+   "p_over": 0.0023
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 49000,
+   "p_over": 0.0013
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 50000,
+   "p_over": 0.0005
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 51000,
+   "p_over": 0.0001
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 52000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 53000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 54000,
+   "p_over": 0.0
+  },
+  {
+   "strategy": "Ladder + buy on spikes",
+   "key": "timed",
+   "cost": 55000,
+   "p_over": 0.0
+  }
+ ],
+ "meta": [
+  {
+   "label": "Model",
+   "value": "20,000 seasons, 5 months, deal chance 15% a month, $10k duty a month, price noise calibrated to the deal markets (AR(1) on logit, phi 0.4, sigma 0.35), $10k cap per market"
+  },
+  {
+   "label": "sim.py",
+   "value": "\"\"\"Monte Carlo strategy lab: how often does each tariff hedge succeed?\n\nModel (one tariff season, T months, daily steps):\n- A deal ends the tariff at a random time with monthly probability h (exponential\n  arrival). Until then the importer pays duty D a month.\n- Polymarket lists \"deal by end of month j?\" for j = 1..T. Its fair Yes price on day t\n  is 1 - exp(-lam_m (end_j - t)), where lam_m is the market's hazard (bias = lam_m / lam).\n- Prices are noisy: logit(price) = logit(fair) + e_t, with e_t an AR(1) shock shared by\n  all months, phi = 0.4 and sigma = 0.35. That matches the deal markets' daily logit moves\n  (sd 0.415, lag-1 autocorrelation of changes -0.3; spikes of 8c+ fell 12c on average\n  within 3 days, in 9 of 14 cases).\n- Buying \"No\" costs 1 - Yes + 1c plus the 0.01 taker fee. A maker order fills at\n  1 - Yes - 0.5c with probability 0.7 a day, no fee.\n- Capacity: at most `cap` dollars per market (10% of a typical market's lifetime volume).\n\nStrategies:\n  none     no hedge\n  roll     $budget on \"No deal by end of this month\" at each month start\n  long     one \"No deal by end of month T\", sized to pay T*D, bought day 0\n  ladder   D contracts of each \"No deal by end of month j\" on day 0 (the LP's answer:\n           payout matches the duty already paid whenever the deal comes)\n  timed    the ladder bought in chunks on spike days in the first 10 days (Yes 8c+ above\n           its 5-day mean), the rest on day 10\n  maker    timed, with maker orders\n\"\"\"\nfrom __future__ import annotations\n\nimport numpy as np\n\nSTRATS = [\"none\", \"roll\", \"long\", \"ladder\", \"timed\", \"maker\"]\nLABELS = {\"none\": \"No hedge\", \"roll\": \"Monthly roll ($5k a month)\", \"long\": \"One long contract\",\n          \"ladder\": \"LP ladder\", \"timed\": \"Ladder + buy on spikes\", \"maker\": \"Ladder + spikes + limit orders\"}\n\n\ndef _expit(x):\n    return 1 / (1 + np.exp(-x))\n\n\ndef _logit(p):\n    p = np.clip(p, 1e-4, 1 - 1e-4)\n    return np.log(p / (1 - p))\n\n\ndef simulate(n=20_000, months=5, h=0.15, bias=1.0, D=10_000, budget=5_000, cap=10_000,\n             phi=0.4, sigma=0.35, slip=0.01, fee=0.01, spike=0.08, window=10, maker_fill=0.7, seed=7):\n    rng = np.random.default_rng(seed)\n    days = 30 * months\n    lam = -np.log(1 - h) / 30\n    lam_m = lam * bias\n    tau = rng.exponential(1 / lam, n)                      # deal day\n    ends = 30 * np.arange(1, months + 1)                   # market expiries\n    # shared AR(1) noise path\n    e = np.zeros((n, days + 1))\n    eps = rng.normal(0, sigma, (n, days + 1))\n    e[:, 0] = eps[:, 0] / np.sqrt(1 - phi ** 2)\n    for t in range(1, days + 1):\n        e[:, t] = phi * e[:, t - 1] + eps[:, t]\n\n    def yes_price(j, t):\n        fair = 1 - np.exp(-lam_m * np.maximum(ends[j] - t, 0.01))\n        return _expit(_logit(fair) + e[:, t])\n\n    def taker_cost(no):\n        return no + slip + fee * no * (1 - no)\n\n    duty = D * np.minimum(tau, days) / 30\n    pays = {j: (tau > ends[j]).astype(float) for j in range(months)}\n    res = {s: {\"premium\": np.zeros(n), \"payout\": np.zeros(n)} for s in STRATS}\n\n    # roll: each month start, if no deal yet, spend `budget` on that month's \"No\"\n    for j in range(months):\n        t0 = 30 * j\n        alive = tau > t0\n        c = taker_cost(1 - yes_price(j, t0))\n        stake = np.minimum(budget, cap)\n        q = stake / c\n        res[\"roll\"][\"premium\"] += alive * stake\n        res[\"roll\"][\"payout\"] += alive * q * pays[j]\n\n    # long: pay T*D if no deal by month T\n    c = taker_cost(1 - yes_price(months - 1, 0))\n    q = np.minimum(months * D, cap / c)\n    res[\"long\"][\"premium\"] += q * c\n    res[\"long\"][\"payout\"] += q * pays[months - 1]\n\n    # ladder: D contracts of every month's \"No\" on day 0 (capped)\n    for j in range(months):\n        c = taker_cost(1 - yes_price(j, 0))\n        q = np.minimum(D, cap / c)\n        res[\"ladder\"][\"premium\"] += q * c\n        res[\"ladder\"][\"payout\"] += q * pays[j]\n\n    # timed and maker: buy the ladder in chunks on spike days within the window\n    for strat in (\"timed\", \"maker\"):\n        for j in range(months):\n            target = np.full(n, float(D))\n            bought = np.zeros(n); spent = np.zeros(n)\n            hist = [yes_price(j, t) for t in range(window + 1)]\n            for t in range(window + 1):\n                y = hist[t]\n                alive = tau > t\n                ref = np.mean(hist[max(0, t - 5):t], axis=0) if t >= 1 else y\n                signal = (y - ref >= spike) & alive\n                last = (t == window) & alive\n                want = np.where(last, target - bought, np.where(signal, np.minimum(target / 2, target - bought), 0))\n                if strat == \"maker\":\n                    filled = rng.random(n) < maker_fill\n                    px_m = np.maximum(0.01, 1 - y - 0.005)\n                    px = np.where(filled | ~last, px_m, taker_cost(1 - y))\n                    want = np.where(filled | last, want, 0)\n                else:\n                    px = taker_cost(1 - y)\n                    if t == window:\n                        pass\n                room = np.maximum(0, cap - spent) / px\n                q = np.minimum(want, room)\n                bought += q; spent += q * px\n            res[strat][\"premium\"] += spent\n            res[strat][\"payout\"] += bought * pays[j]\n\n    out = {}\n    base = duty\n    for s in STRATS:\n        net = duty + res[s][\"premium\"] - res[s][\"payout\"]\n        cover = np.divide(res[s][\"payout\"], duty, out=np.zeros(n), where=duty > 0)\n        out[s] = {\n            \"label\": LABELS[s],\n            \"mean_cost\": float(net.mean()), \"sd_cost\": float(net.std()),\n            \"p05\": float(np.percentile(net, 5)), \"p95\": float(np.percentile(net, 95)),\n            \"worst\": float(net.max()),\n            \"mean_premium\": float(res[s][\"premium\"].mean()),\n            \"p_payout\": float((res[s][\"payout\"] > 0).mean()),\n            \"p_cover_half\": float((cover >= 0.5).mean()),\n            \"p_beats_no_hedge_when_tariff_lasts\": float(((net < base) & (tau > 60)).mean() / max((tau > 60).mean(), 1e-9)),\n            \"variance_cut\": float(1 - net.var() / base.var()) if s != \"none\" else 0.0,\n        }\n    out[\"_meta\"] = {\"n\": n, \"months\": months, \"h\": h, \"bias\": bias, \"D\": D, \"budget\": budget, \"cap\": cap,\n                    \"phi\": phi, \"sigma\": sigma, \"p_no_deal_all_season\": float((tau > days).mean())}\n    return out, (duty, res, tau)\n\n\ndef grid(**kw):\n    rows = []\n    for h in [0.05, 0.10, 0.15, 0.25, 0.35]:\n        for bias in [1.0, 1.5]:\n            r, _ = simulate(h=h, bias=bias, **kw)\n            for s in STRATS:\n                rows.append({\"h\": h, \"bias\": bias, \"strategy\": r[s][\"label\"], \"key\": s,\n                             \"mean_cost\": round(r[s][\"mean_cost\"]), \"p95\": round(r[s][\"p95\"]),\n                             \"variance_cut\": round(r[s][\"variance_cut\"], 3)})\n    return rows\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}

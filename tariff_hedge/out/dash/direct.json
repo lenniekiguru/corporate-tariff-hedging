@@ -1,0 +1,28 @@
+{
+ "rows": [
+  {
+   "contract": "Will the additional 50% Section 338 tariffs begin applying to covered Canadian goods on August 19, 2026?",
+   "venue": "Kalshi",
+   "paid": 0.0,
+   "why": "A three-day suspension moved the start to 12:01 AM Aug 22, 2026. The market paid $0 and importers paid the 50% three days later."
+  },
+  {
+   "contract": "Tariff increase on Canada in effect by Dec 31, 2026?",
+   "venue": "Polymarket",
+   "paid": 0.0,
+   "why": "The product-list Section 338 tariff does not count as a general-rate increase, so this market still sits near 5c after the 50% tariff took effect."
+  },
+  {
+   "contract": "U.S. tariff rate on China on Dec 31, 2026 (15-25% or higher)",
+   "venue": "Polymarket",
+   "paid": 0.0,
+   "why": "Settles Dec 31, 2026 on the general rate; the Nov 25 proposal cannot take effect before Feb 2027, and product-list duties are excluded."
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "snapshot_2026-12-02.json (Polymarket Gamma/CLOB and Kalshi Trade API, pulled 2026-12-02T03:02:25Z)"
+  }
+ ]
+}

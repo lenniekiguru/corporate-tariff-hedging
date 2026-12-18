@@ -1,0 +1,35 @@
+{
+ "rows": [
+  {
+   "metric": "Does traditional finance hedge it?",
+   "sp500": "Yes (options, futures)",
+   "tariffs": "No (insurance excludes the duty)"
+  },
+  {
+   "metric": "Same settlement number on every venue?",
+   "sp500": "Yes, one official close",
+   "tariffs": "No (general vs product-list, Aug 19 vs Aug 22)"
+  },
+  {
+   "metric": "Price gap between venues",
+   "sp500": "1.4c, under ~2c of fees",
+   "tariffs": "Spreads of 4c (China, Polymarket) to 73c (Section 338 deal, Kalshi)"
+  },
+  {
+   "metric": "Contract that names the risk paid when it hit?",
+   "sp500": "n/a",
+   "tariffs": "No: 3 of 3 paid $0"
+  },
+  {
+   "metric": "'No deal' contract paid while the tariff hit?",
+   "sp500": "n/a",
+   "tariffs": "Yes: 4 of 4 months"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "snapshot_2026-12-02.json (Polymarket Gamma/CLOB and Kalshi Trade API, pulled 2026-12-02T03:02:25Z)"
+  }
+ ]
+}

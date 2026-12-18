@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "deal_month": "Aug",
+   "duty_paid": 0,
+   "ladder_pays": 0
+  },
+  {
+   "deal_month": "Sep",
+   "duty_paid": 3226,
+   "ladder_pays": 3703
+  },
+  {
+   "deal_month": "Oct",
+   "duty_paid": 13226,
+   "ladder_pays": 13225
+  },
+  {
+   "deal_month": "Nov",
+   "duty_paid": 23226,
+   "ladder_pays": 33225
+  },
+  {
+   "deal_month": "Dec",
+   "duty_paid": 33226,
+   "ladder_pays": 33225
+  },
+  {
+   "deal_month": "No deal in 2026",
+   "duty_paid": 43226,
+   "ladder_pays": 43225
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "LP ladder bought Aug 27, 2026 (ladder.py); duty = $10k a month from Aug 22, deal at the end of the month shown"
+  }
+ ]
+}

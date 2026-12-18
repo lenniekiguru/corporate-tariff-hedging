@@ -1,0 +1,65 @@
+{
+ "rows": [
+  {
+   "bracket": "<5%",
+   "bid": 0.002,
+   "ask": 0.003,
+   "volume_usd": 8927,
+   "contracts_on_book": 537.6,
+   "importer_loss_usd": 0,
+   "share_covered_by_8_ask_levels": null
+  },
+  {
+   "bracket": "5-15%",
+   "bid": 0.9,
+   "ask": 0.93,
+   "volume_usd": 22312,
+   "contracts_on_book": 7306.4,
+   "importer_loss_usd": 0.0,
+   "share_covered_by_8_ask_levels": null
+  },
+  {
+   "bracket": "15-25%",
+   "bid": 0.035,
+   "ask": 0.075,
+   "volume_usd": 10987,
+   "contracts_on_book": 153.4,
+   "importer_loss_usd": 37500.0,
+   "share_covered_by_8_ask_levels": 0.0041
+  },
+  {
+   "bracket": "25-35%",
+   "bid": 0.01,
+   "ask": 0.025,
+   "volume_usd": 8231,
+   "contracts_on_book": 1076.9,
+   "importer_loss_usd": 87500.0,
+   "share_covered_by_8_ask_levels": 0.0123
+  },
+  {
+   "bracket": "35%+",
+   "bid": 0.014,
+   "ask": 0.033,
+   "volume_usd": 7755,
+   "contracts_on_book": 797.7,
+   "importer_loss_usd": 137500.0,
+   "share_covered_by_8_ask_levels": 0.0058
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "snapshot_2026-12-02.json (Polymarket Gamma/CLOB and Kalshi Trade API, pulled 2026-12-02T03:02:25Z)"
+  },
+  {
+   "label": "Importer",
+   "value": "$500k a quarter of China List 3 goods; loss = extra points x $500k (research pack example)"
+  },
+  {
+   "label": "run.py",
+   "value": "\"\"\"Build every number the dashboard and slides use, from one snapshot file.\n\n    python -m tariffhedge.run data/snapshot_2026-12-02.json out/results.json\n\"\"\"\nfrom __future__ import annotations\n\nimport json\nimport sys\n\nfrom . import backtest\nfrom .lp import Contract, cheapest_hedge, max_coverage\n\n\ndef december_hedge(snap: dict, monthly_goods=20_000, tariff_rate=0.50, budget=10_000) -> dict:\n    \"\"\"Live books on Dec 2: protect December for the Canadian-goods importer.\n\n    States of the world by Dec 31:\n      no_deal     - no US-Canada tariff deal at all (Section 338 stays)\n      338_cut     - a deal that cuts Section 338 (importer's bill falls)\n      other_deal  - a deal that lowers some other tariff, Section 338 stays\n    \"\"\"\n    duty = monthly_goods * tariff_rate\n    loss = {\"no_deal\": duty, \"338_cut\": 0.0, \"other_deal\": duty}\n    states = list(loss)\n    dec = next(m for m in snap[\"canada_deal\"][\"markets\"] if m[\"key\"] == \"dec31\")\n    k = snap[\"kalshi_338_deal\"]\n    contracts = [\n        Contract(\"Polymarket NO: no US-Canada deal by Dec 31\", \"Polymarket\", [\"no_deal\"],\n                 [tuple(l) for l in dec[\"no_asks\"]], fee_rate=snap[\"canada_deal\"][\"fee_schedule\"][\"rate\"]),\n        Contract(\"Kalshi NO: no Section 338 deal in 2026\", \"Kalshi\", [\"no_deal\", \"other_deal\"],\n                 [(k[\"no_ask\"], k[\"no_ask_size\"])]),\n    ]\n    full = cheapest_hedge(contracts, states, loss)\n    best = max_coverage(contracts, states, loss, budget)\n    depth = {c.name: {\"contracts\": round(sum(s for _, s in c.levels), 1),\n                      \"cost_all\": round(sum(p * s for p, s in c.levels), 2)} for c in contracts}\n    return {\"duty_at_risk\": duty, \"loss_by_state\": loss, \"budget\": budget, \"book_depth\": depth,\n            \"full_cover\": full.__dict__, \"best_for_budget\": best.__dict__}\n\n\ndef china_direct(snap: dict, quarterly_goods=500_000) -> dict:\n    \"\"\"The research pack's stylized China importer, priced on the Dec 31 bracket market.\"\"\"\n    br = {b[\"bracket\"]: b for b in snap[\"china_rate_dec31\"][\"brackets\"]}\n    loss = {\"5-15%\": 0.0, \"15-25%\": 0.075 * quarterly_goods, \"25-35%\": 0.175 * quarterly_goods, \"35%+\": 0.275 * quarterly_goods}\n    states = list(loss)\n    contracts = [Contract(f\"Polymarket YES: China rate {b}\", \"Polymarket\", [b], [tuple(l) for l in br[b][\"asks\"]],\n                          fees_enabled=False) for b in [\"15-25%\", \"25-35%\", \"35%+\"]]\n    full = cheapest_hedge(contracts, states, loss)\n    big = max_coverage(contracts, states, loss, budget=1e9)\n    return {\"loss_by_state\": loss, \"full_cover\": full.__dict__, \"everything_on_the_book\": big.__dict__}\n\n\ndef dec31_buy_and_hold(snap: dict, entry_date=\"2026-08-25\", slippage=0.01) -> dict:\n    \"\"\"One longer-dated alternative to rolling: buy NO on 'deal by Dec 31' once, hold.\"\"\"\n    dec = next(m for m in snap[\"canada_deal\"][\"markets\"] if m[\"key\"] == \"dec31\")\n    d, yes = backtest._price_on(dec[\"hist\"], entry_date)\n    paid = 1 - yes + slippage\n    now = 1 - dec[\"best_ask_yes\"]  # what a NO holder could sell for today (1 - YES ask)\n    return {\"entry_date\": d, \"no_price_paid\": round(paid, 3), \"no_bid_now\": round(now, 3),\n            \"mark_to_market_gain_per_dollar\": round(now / paid - 1, 3),\n            \"pays_if_no_deal_by_dec31\": round(1 / paid - 1, 3), \"status\": \"open until Dec 31, 2026\"}\n\n\ndef main(snapshot_path: str, out_path: str):\n    snap = json.load(open(snapshot_path))\n    base = backtest.run(snap)\n    sens = []\n    for budget in [2_500, 5_000, 10_000, 20_000, 40_000]:\n        r = backtest.run(snap, monthly_budget=budget)\n        sens.append({\"monthly_budget\": budget, **r[\"totals\"]})\n    full = backtest.run(snap, monthly_budget=None, cover_share=1.0)\n    results = {\n        \"snapshot\": snapshot_path, \"pulled_at_utc\": snap[\"pulled_at_utc\"],\n        \"backtest\": base,\n        \"budget_sensitivity\": sens,\n        \"full_cover_attempt\": full,\n        \"direct_contracts\": backtest.direct_contracts_report(snap),\n        \"dec31_buy_and_hold\": dec31_buy_and_hold(snap),\n        \"december_hedge\": december_hedge(snap),\n        \"china_direct\": china_direct(snap),\n        \"sp500_baseline\": snap[\"sp500_baseline\"],\n        \"canada_deal_hist\": {m[\"key\"]: m[\"hist\"] for m in snap[\"canada_deal\"][\"markets\"]},\n    }\n    json.dump(results, open(out_path, \"w\"), indent=1, default=str)\n    return results\n\n\nif __name__ == \"__main__\":\n    r = main(sys.argv[1], sys.argv[2])\n    t = r[\"backtest\"][\"totals\"]\n    print(json.dumps(t, indent=1))\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "item": "Duty at risk in December",
+   "value": 10000.0,
+   "unit": "usd"
+  },
+  {
+   "item": "Budget",
+   "value": 10000,
+   "unit": "usd"
+  },
+  {
+   "item": "Polymarket NO contracts in the lowest 8 ask levels",
+   "value": 2070.6,
+   "unit": "contracts"
+  },
+  {
+   "item": "Kalshi NO contracts on the book",
+   "value": 60,
+   "unit": "contracts"
+  },
+  {
+   "item": "Spent (lowest 8 ask levels)",
+   "value": 1871.33,
+   "unit": "usd"
+  },
+  {
+   "item": "Pays if no deal at all",
+   "value": 2130.55,
+   "unit": "usd"
+  },
+  {
+   "item": "Pays if a deal skips Section 338",
+   "value": 60.0,
+   "unit": "usd"
+  },
+  {
+   "item": "Share of December duty covered if no deal",
+   "value": 0.2131,
+   "unit": "share"
+  },
+  {
+   "item": "Guaranteed share in every bad state",
+   "value": 0.006,
+   "unit": "share"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "snapshot_2026-12-02.json (Polymarket Gamma/CLOB and Kalshi Trade API, pulled 2026-12-02T03:02:25Z)"
+  },
+  {
+   "label": "lp.py",
+   "value": "\"\"\"The hedge linear program.\n\nSame idea as our S&P \"cheapest $1 basket\" LP, with the $1 swapped for what the\nbusiness loses in each state of the world:\n\n    minimise   sum_j (ask_j + fee_j) * x_j\n    subject to sum_j A[s, j] * x_j >= L[s]   for every state s\n               0 <= x_j <= size_j             (only what the book shows)\n\nEach price level of each order book is its own column, so the LP walks the book.\nWhen the book is too thin to cover L in every state, `max_coverage` instead finds\nthe basket that covers the largest guaranteed share of the loss for a given budget:\n\n    maximise   t\n    subject to sum_j A[s, j] * x_j >= t * L[s]   for states with L[s] > 0\n               sum_j cost_j * x_j <= budget\n               0 <= x_j <= size_j,  0 <= t <= 1\n\"\"\"\nfrom __future__ import annotations\n\nfrom dataclasses import dataclass, field\n\nimport numpy as np\nfrom scipy.optimize import linprog\n\nfrom .fees import fee_per_contract, kalshi_fee\n\n\n@dataclass\nclass Contract:\n    name: str            # e.g. \"Polymarket NO: no US-Canada deal by Dec 31\"\n    venue: str           # \"Polymarket\" or \"Kalshi\"\n    pays_in: list[str]   # states where this contract pays $1\n    levels: list[tuple[float, float]]  # (ask price, size) from the order book\n    fee_rate: float | None = None\n    fees_enabled: bool = True\n\n\n@dataclass\nclass HedgeResult:\n    status: str\n    cost: float\n    fees: float\n    buys: list[dict] = field(default_factory=list)\n    payout_by_state: dict = field(default_factory=dict)\n    coverage_by_state: dict = field(default_factory=dict)\n    worst_case_coverage: float | None = None\n\n\ndef _columns(contracts: list[Contract], states: list[str]):\n    cols = []\n    for c in contracts:\n        for price, size in c.levels:\n            fee = fee_per_contract(c.venue, price, c.fee_rate, c.fees_enabled)\n            cols.append({\"contract\": c, \"price\": price, \"size\": size, \"unit_cost\": price + fee, \"fee\": fee})\n    A = np.array([[1.0 if s in col[\"contract\"].pays_in else 0.0 for col in cols] for s in states])\n    return cols, A\n\n\ndef _summarise(cols, A, x, states, loss, status) -> HedgeResult:\n    buys, cost, fees = {}, 0.0, 0.0\n    for col, q in zip(cols, x):\n        if q < 1e-6:\n            continue\n        key = col[\"contract\"].name\n        b = buys.setdefault(key, {\"contract\": key, \"venue\": col[\"contract\"].venue, \"contracts\": 0.0, \"cost\": 0.0, \"levels\": []})\n        b[\"contracts\"] += q\n        b[\"cost\"] += q * col[\"price\"]\n        b[\"levels\"].append((col[\"price\"], round(q, 2)))\n        cost += q * col[\"price\"]\n        fees += q * col[\"fee\"]\n    # Kalshi rounds the fee up to the cent on every order: add the rounding back.\n    for b in buys.values():\n        if b[\"venue\"].lower().startswith(\"kalshi\"):\n            exact = sum(0.07 * q * p * (1 - p) for p, q in b[\"levels\"])\n            rounded = sum(kalshi_fee(q, p) for p, q in b[\"levels\"])\n            fees += rounded - exact\n    payout = {s: float(A[i] @ x) for i, s in enumerate(states)}\n    cov = {s: (payout[s] / loss[s] if loss[s] > 0 else None) for s in states}\n    worst = min([v for v in cov.values() if v is not None], default=None)\n    return HedgeResult(status, round(cost, 2), round(fees, 2), list(buys.values()), payout, cov, worst)\n\n\ndef cheapest_hedge(contracts: list[Contract], states: list[str], loss: dict[str, float]) -> HedgeResult:\n    cols, A = _columns(contracts, states)\n    c = np.array([col[\"unit_cost\"] for col in cols])\n    L = np.array([loss[s] for s in states])\n    res = linprog(c, A_ub=-A, b_ub=-L, bounds=[(0, col[\"size\"]) for col in cols], method=\"highs\")\n    if res.status != 0:\n        return HedgeResult(\"infeasible: the books are too thin to cover the loss in every state\", 0, 0)\n    return _summarise(cols, A, res.x, states, loss, \"covered in every state\")\n\n\ndef max_coverage(contracts: list[Contract], states: list[str], loss: dict[str, float], budget: float) -> HedgeResult:\n    cols, A = _columns(contracts, states)\n    n = len(cols)\n    # variables: x_1..x_n, t ; maximise t  ->  minimise -t\n    c = np.zeros(n + 1); c[-1] = -1.0\n    rows, rhs = [], []\n    for i, s in enumerate(states):\n        if loss[s] > 0:\n            rows.append(np.concatenate([-A[i], [loss[s]]])); rhs.append(0.0)\n    rows.append(np.concatenate([[col[\"unit_cost\"] for col in cols], [0.0]])); rhs.append(budget)\n    bounds = [(0, col[\"size\"]) for col in cols] + [(0, 1)]\n    res = linprog(c, A_ub=np.array(rows), b_ub=np.array(rhs), bounds=bounds, method=\"highs\")\n    out = _summarise(cols, A, res.x[:-1], states, loss, \"max guaranteed coverage for the budget\")\n    out.worst_case_coverage = float(res.x[-1])\n    return out\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "run.py",
+   "value": "\"\"\"Build every number the dashboard and slides use, from one snapshot file.\n\n    python -m tariffhedge.run data/snapshot_2026-12-02.json out/results.json\n\"\"\"\nfrom __future__ import annotations\n\nimport json\nimport sys\n\nfrom . import backtest\nfrom .lp import Contract, cheapest_hedge, max_coverage\n\n\ndef december_hedge(snap: dict, monthly_goods=20_000, tariff_rate=0.50, budget=10_000) -> dict:\n    \"\"\"Live books on Dec 2: protect December for the Canadian-goods importer.\n\n    States of the world by Dec 31:\n      no_deal     - no US-Canada tariff deal at all (Section 338 stays)\n      338_cut     - a deal that cuts Section 338 (importer's bill falls)\n      other_deal  - a deal that lowers some other tariff, Section 338 stays\n    \"\"\"\n    duty = monthly_goods * tariff_rate\n    loss = {\"no_deal\": duty, \"338_cut\": 0.0, \"other_deal\": duty}\n    states = list(loss)\n    dec = next(m for m in snap[\"canada_deal\"][\"markets\"] if m[\"key\"] == \"dec31\")\n    k = snap[\"kalshi_338_deal\"]\n    contracts = [\n        Contract(\"Polymarket NO: no US-Canada deal by Dec 31\", \"Polymarket\", [\"no_deal\"],\n                 [tuple(l) for l in dec[\"no_asks\"]], fee_rate=snap[\"canada_deal\"][\"fee_schedule\"][\"rate\"]),\n        Contract(\"Kalshi NO: no Section 338 deal in 2026\", \"Kalshi\", [\"no_deal\", \"other_deal\"],\n                 [(k[\"no_ask\"], k[\"no_ask_size\"])]),\n    ]\n    full = cheapest_hedge(contracts, states, loss)\n    best = max_coverage(contracts, states, loss, budget)\n    depth = {c.name: {\"contracts\": round(sum(s for _, s in c.levels), 1),\n                      \"cost_all\": round(sum(p * s for p, s in c.levels), 2)} for c in contracts}\n    return {\"duty_at_risk\": duty, \"loss_by_state\": loss, \"budget\": budget, \"book_depth\": depth,\n            \"full_cover\": full.__dict__, \"best_for_budget\": best.__dict__}\n\n\ndef china_direct(snap: dict, quarterly_goods=500_000) -> dict:\n    \"\"\"The research pack's stylized China importer, priced on the Dec 31 bracket market.\"\"\"\n    br = {b[\"bracket\"]: b for b in snap[\"china_rate_dec31\"][\"brackets\"]}\n    loss = {\"5-15%\": 0.0, \"15-25%\": 0.075 * quarterly_goods, \"25-35%\": 0.175 * quarterly_goods, \"35%+\": 0.275 * quarterly_goods}\n    states = list(loss)\n    contracts = [Contract(f\"Polymarket YES: China rate {b}\", \"Polymarket\", [b], [tuple(l) for l in br[b][\"asks\"]],\n                          fees_enabled=False) for b in [\"15-25%\", \"25-35%\", \"35%+\"]]\n    full = cheapest_hedge(contracts, states, loss)\n    big = max_coverage(contracts, states, loss, budget=1e9)\n    return {\"loss_by_state\": loss, \"full_cover\": full.__dict__, \"everything_on_the_book\": big.__dict__}\n\n\ndef dec31_buy_and_hold(snap: dict, entry_date=\"2026-08-25\", slippage=0.01) -> dict:\n    \"\"\"One longer-dated alternative to rolling: buy NO on 'deal by Dec 31' once, hold.\"\"\"\n    dec = next(m for m in snap[\"canada_deal\"][\"markets\"] if m[\"key\"] == \"dec31\")\n    d, yes = backtest._price_on(dec[\"hist\"], entry_date)\n    paid = 1 - yes + slippage\n    now = 1 - dec[\"best_ask_yes\"]  # what a NO holder could sell for today (1 - YES ask)\n    return {\"entry_date\": d, \"no_price_paid\": round(paid, 3), \"no_bid_now\": round(now, 3),\n            \"mark_to_market_gain_per_dollar\": round(now / paid - 1, 3),\n            \"pays_if_no_deal_by_dec31\": round(1 / paid - 1, 3), \"status\": \"open until Dec 31, 2026\"}\n\n\ndef main(snapshot_path: str, out_path: str):\n    snap = json.load(open(snapshot_path))\n    base = backtest.run(snap)\n    sens = []\n    for budget in [2_500, 5_000, 10_000, 20_000, 40_000]:\n        r = backtest.run(snap, monthly_budget=budget)\n        sens.append({\"monthly_budget\": budget, **r[\"totals\"]})\n    full = backtest.run(snap, monthly_budget=None, cover_share=1.0)\n    results = {\n        \"snapshot\": snapshot_path, \"pulled_at_utc\": snap[\"pulled_at_utc\"],\n        \"backtest\": base,\n        \"budget_sensitivity\": sens,\n        \"full_cover_attempt\": full,\n        \"direct_contracts\": backtest.direct_contracts_report(snap),\n        \"dec31_buy_and_hold\": dec31_buy_and_hold(snap),\n        \"december_hedge\": december_hedge(snap),\n        \"china_direct\": china_direct(snap),\n        \"sp500_baseline\": snap[\"sp500_baseline\"],\n        \"canada_deal_hist\": {m[\"key\"]: m[\"hist\"] for m in snap[\"canada_deal\"][\"markets\"]},\n    }\n    json.dump(results, open(out_path, \"w\"), indent=1, default=str)\n    return results\n\n\nif __name__ == \"__main__\":\n    r = main(sys.argv[1], sys.argv[2])\n    t = r[\"backtest\"][\"totals\"]\n    print(json.dumps(t, indent=1))\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}

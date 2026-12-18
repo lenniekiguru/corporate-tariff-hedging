@@ -1,0 +1,72 @@
+{
+ "rows": [
+  {
+   "period": "Aug 22-31",
+   "market": "Deal by Aug 31?",
+   "entry_date": "2026-08-19",
+   "yes_price": 0.39,
+   "result": "No",
+   "volume_usd": 52302,
+   "days_in_force": 10,
+   "days_in_period": 31,
+   "market_end_utc": "2026-09-01T03:59:00Z",
+   "resolved_onchain_utc": "2026-09-03T01:33:30Z",
+   "hours_to_resolution": 45.6,
+   "fee_rate": 0.01
+  },
+  {
+   "period": "September",
+   "market": "Deal by Sep 30?",
+   "entry_date": "2026-09-01",
+   "yes_price": 0.095,
+   "result": "No",
+   "volume_usd": 73798,
+   "days_in_force": 30,
+   "days_in_period": 30,
+   "market_end_utc": "2026-10-01T03:59:00Z",
+   "resolved_onchain_utc": "2026-10-01T19:02:24Z",
+   "hours_to_resolution": 15.1,
+   "fee_rate": 0.01
+  },
+  {
+   "period": "October",
+   "market": "Deal by Oct 31?",
+   "entry_date": "2026-10-01",
+   "yes_price": 0.175,
+   "result": "No",
+   "volume_usd": 151773,
+   "days_in_force": 31,
+   "days_in_period": 31,
+   "market_end_utc": "2026-11-01T03:59:00Z",
+   "resolved_onchain_utc": "2026-11-16T07:28:04Z",
+   "hours_to_resolution": 363.5,
+   "fee_rate": 0.01
+  },
+  {
+   "period": "November",
+   "market": "Deal by Nov 30?",
+   "entry_date": "2026-11-02",
+   "yes_price": 0.415,
+   "result": "No",
+   "volume_usd": 3691,
+   "days_in_force": 30,
+   "days_in_period": 30,
+   "market_end_utc": "2026-12-01T04:59:00Z",
+   "resolved_onchain_utc": "2026-12-01T22:01:03Z",
+   "hours_to_resolution": 17.0,
+   "fee_rate": 0.01
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "snapshot_2026-12-02.json (Polymarket Gamma/CLOB and Kalshi Trade API, pulled 2026-12-02T03:02:25Z)"
+  },
+  {
+   "label": "backtest.py",
+   "value": "\"\"\"Backtest: insure the deal, not the tariff.\n\nA small importer of Canadian goods covered by the 50% Section 338 tariff (in force\nfrom 12:01 AM Aug 22, 2026) buys \"No\" on Polymarket's monthly \"US-Canada agreement\nto lower tariffs by <month end>?\" market at the start of each month. \"No\" pays $1\nfor every month the tariff survives without a deal; if a deal is announced, the\nhedge loses what it cost, but the tariff bill falls.\n\nEntry prices are Polymarket daily price-history points (mid/last), plus a slippage\nallowance to approximate the ask, plus the taker fee from the market's feeSchedule.\n\"\"\"\nfrom __future__ import annotations\n\nfrom dataclasses import dataclass, asdict\nfrom datetime import date\n\nfrom .fees import polymarket_fee\n\nTARIFF_START = date(2026, 8, 22)\n\n\n@dataclass\nclass Month:\n    label: str\n    market_key: str\n    entry_date: str\n    days_tariff_in_force: int\n    days_in_period: int\n\n\nSCHEDULE = [\n    Month(\"Aug 22-31\", \"aug31\", \"2026-08-19\", 10, 31),   # market opened Aug 18; buy before the tariff starts\n    Month(\"September\", \"sep30\", \"2026-09-01\", 30, 30),\n    Month(\"October\",   \"oct31\", \"2026-10-01\", 31, 31),\n    Month(\"November\",  \"nov30\", \"2026-11-02\", 30, 30),   # first price point in November\n]\n\n\ndef _price_on(hist: list, day: str) -> tuple[str, float]:\n    for d, p in hist:\n        if d >= day:\n            return d, p\n    raise ValueError(f\"no price on or after {day}\")\n\n\ndef run(snapshot: dict, monthly_goods: float = 20_000, tariff_rate: float = 0.50,\n        monthly_budget: float | None = 10_000, cover_share: float | None = None,\n        slippage: float = 0.01, max_share_of_volume: float = 0.10) -> dict:\n    \"\"\"monthly_budget: dollars put on \"No\" each month (capital comes back at settlement).\n    cover_share: alternatively, size the hedge so its gain offsets this share of the month's duty.\n    max_share_of_volume: flag a month as unfillable if the trade needs more than this share of\n    the market's lifetime volume (a rough liquidity check, not a model of the book).\"\"\"\n    mk = {m[\"key\"]: m for m in snapshot[\"canada_deal\"][\"markets\"]}\n    fee_rate = snapshot[\"canada_deal\"][\"fee_schedule\"][\"rate\"]\n    rows, tot_duty, tot_gain, tot_gain_fillable = [], 0.0, 0.0, 0.0\n    for m in SCHEDULE:\n        mkt = mk[m.market_key]\n        d, yes = _price_on(mkt[\"hist\"], m.entry_date)\n        no_price = min(0.99, 1 - yes + slippage)\n        fee = polymarket_fee(1, no_price, fee_rate)\n        unit = no_price + fee\n        duty = monthly_goods * tariff_rate * m.days_tariff_in_force / m.days_in_period\n        if cover_share is not None:\n            n = cover_share * duty / (1 - unit)\n            outlay = n * unit\n        else:\n            outlay = monthly_budget\n            n = outlay / unit\n        paid = 1.0 if mkt[\"result\"] == \"No\" else 0.0\n        payout = n * paid\n        gain = payout - outlay\n        volume_needed = outlay  # dollars traded\n        fillable = volume_needed <= max_share_of_volume * mkt[\"volume_usd\"]\n        rows.append({\n            \"period\": m.label, \"market\": f\"Deal by {mkt['label']}?\", \"entry_date\": d,\n            \"yes_price\": yes, \"no_price_paid\": round(no_price, 4), \"fee_per_contract\": round(fee, 5),\n            \"contracts\": round(n), \"outlay\": round(outlay, 2), \"result\": mkt[\"result\"],\n            \"payout\": round(payout, 2), \"gain\": round(gain, 2), \"extra_duty\": round(duty, 2),\n            \"share_of_duty_offset\": round(gain / duty, 3) if duty else None,\n            \"market_lifetime_volume\": mkt[\"volume_usd\"],\n            \"share_of_lifetime_volume\": round(volume_needed / mkt[\"volume_usd\"], 3),\n            \"fillable\": fillable,\n            \"hours_end_to_onchain_resolution\": _hours(mkt.get(\"end_utc\"), mkt.get(\"closed_utc\")),\n        })\n        tot_duty += duty; tot_gain += gain\n        if fillable:\n            tot_gain_fillable += gain\n    # The other path: what if the deal had come in a given month instead?\n    counterfactual = []\n    for i, r in enumerate(rows):\n        months_left = len(rows) - i - 1\n        duty_avoided = sum(x[\"extra_duty\"] for x in rows[i + 1:])\n        counterfactual.append({\n            \"deal_announced_in\": r[\"period\"], \"hedge_loses\": r[\"outlay\"],\n            \"later_duty_avoided\": round(duty_avoided, 2), \"months_of_relief\": months_left,\n        })\n    return {\n        \"assumptions\": {\"monthly_goods\": monthly_goods, \"tariff_rate\": tariff_rate, \"monthly_budget\": monthly_budget,\n                        \"cover_share\": cover_share, \"slippage\": slippage, \"fee_rate\": fee_rate,\n                        \"max_share_of_volume\": max_share_of_volume, \"tariff_start\": str(TARIFF_START)},\n        \"rows\": rows,\n        \"totals\": {\"extra_duty\": round(tot_duty, 2), \"hedge_gain\": round(tot_gain, 2),\n                   \"hedge_gain_fillable_months\": round(tot_gain_fillable, 2),\n                   \"share_offset_all\": round(tot_gain / tot_duty, 3),\n                   \"share_offset_fillable\": round(tot_gain_fillable / tot_duty, 3)},\n        \"if_deal_had_happened\": counterfactual,\n    }\n\n\ndef _hours(a: str | None, b: str | None):\n    if not a or not b:\n        return None\n    from datetime import datetime\n    f = lambda s: datetime.fromisoformat(s.replace(\"Z\", \"+00:00\"))\n    return round((f(b) - f(a)).total_seconds() / 3600, 1)\n\n\ndef direct_contracts_report(snapshot: dict) -> list[dict]:\n    \"\"\"What the contracts that name the tariff itself would have paid an importer.\"\"\"\n    return [\n        {\"contract\": snapshot[\"kalshi_338_takes_effect\"][\"title\"], \"venue\": \"Kalshi\",\n         \"paid\": 0.0, \"why\": snapshot[\"kalshi_338_takes_effect\"][\"what_happened\"]},\n        {\"contract\": \"Tariff increase on Canada in effect by Dec 31, 2026?\", \"venue\": \"Polymarket\",\n         \"paid\": 0.0, \"why\": snapshot[\"polymarket_canada_increase\"][\"what_happened\"]},\n        {\"contract\": \"U.S. tariff rate on China on Dec 31, 2026 (15-25% or higher)\", \"venue\": \"Polymarket\",\n         \"paid\": 0.0, \"why\": \"Settles Dec 31, 2026 on the general rate; the Nov 25 proposal cannot take effect before Feb 2027, and product-list duties are excluded.\"},\n    ]\n",
+   "type": "code",
+   "lang": "python"
+  }
+ ]
+}

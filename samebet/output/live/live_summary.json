@@ -1,0 +1,234 @@
+{
+ "note": "Executable = every leg showed at least 1 contract and the quotes stood at the same moment; fees included. Options results are indicative (delayed Yahoo quotes, no sizes).",
+ "days": [
+  {
+   "day": "2026-11-25",
+   "snapshots": 78,
+   "previous_close": 7201.09,
+   "polymarket_standing_share": 0.182,
+   "yahoo_delay_minutes": 15,
+   "yahoo_delay_corr": 0.916,
+   "kalshi_spread_median": 0.020000000000000018,
+   "cross_venue": {
+    "executable_checked": 14,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0033,
+    "contracts_at_best": 13.0
+   },
+   "bundle_all_yes": {
+    "executable_checked": 76,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.515,
+    "contracts_at_best": 2.0
+   },
+   "bundle_no_set": {
+    "executable_checked": 75,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.1219,
+    "contracts_at_best": 100000.0
+   },
+   "options_indicative": {
+    "indicative_checked": 0,
+    "positive_after_fees": 0,
+    "best_per_dollar": null
+   }
+  },
+  {
+   "day": "2026-11-27",
+   "snapshots": 0,
+   "note": "no market-hours snapshots"
+  },
+  {
+   "day": "2026-11-30",
+   "snapshots": 80,
+   "previous_close": 7297.49,
+   "polymarket_standing_share": 0.519,
+   "yahoo_delay_minutes": 15,
+   "yahoo_delay_corr": 0.952,
+   "kalshi_spread_median": 0.020000000000000018,
+   "cross_venue": {
+    "executable_checked": 41,
+    "profitable_after_fees": 1,
+    "best_per_contract": 0.0016,
+    "contracts_at_best": 2.0
+   },
+   "bundle_all_yes": {
+    "executable_checked": 79,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.4355,
+    "contracts_at_best": 11.0
+   },
+   "bundle_no_set": {
+    "executable_checked": 79,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0777,
+    "contracts_at_best": 30.0
+   },
+   "options_indicative": {
+    "indicative_checked": 5,
+    "positive_after_fees": 0,
+    "best_per_dollar": -0.0334
+   }
+  },
+  {
+   "day": "2026-12-01",
+   "snapshots": 80,
+   "previous_close": 7344.73,
+   "polymarket_standing_share": 0.646,
+   "yahoo_delay_minutes": 15,
+   "yahoo_delay_corr": 0.964,
+   "kalshi_spread_median": 0.015000000000000013,
+   "cross_venue": {
+    "executable_checked": 49,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0015,
+    "contracts_at_best": 20.0
+   },
+   "bundle_all_yes": {
+    "executable_checked": 79,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.4367,
+    "contracts_at_best": 30.0
+   },
+   "bundle_no_set": {
+    "executable_checked": 79,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0631,
+    "contracts_at_best": 100000.0
+   },
+   "options_indicative": {
+    "indicative_checked": 10,
+    "positive_after_fees": 0,
+    "best_per_dollar": -0.026
+   }
+  },
+  {
+   "day": "2026-12-02",
+   "snapshots": 80,
+   "previous_close": 7404.2,
+   "polymarket_standing_share": 0.329,
+   "yahoo_delay_minutes": 15,
+   "yahoo_delay_corr": 0.94,
+   "kalshi_spread_median": 0.015000000000000013,
+   "cross_venue": {
+    "executable_checked": 26,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0064,
+    "contracts_at_best": 10.0
+   },
+   "bundle_all_yes": {
+    "executable_checked": 76,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.33,
+    "contracts_at_best": 26.0
+   },
+   "bundle_no_set": {
+    "executable_checked": 77,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0515,
+    "contracts_at_best": 100000.0
+   },
+   "options_indicative": {
+    "indicative_checked": 14,
+    "positive_after_fees": 0,
+    "best_per_dollar": -0.0048
+   }
+  },
+  {
+   "day": "2026-12-03",
+   "snapshots": 80,
+   "previous_close": 7401.26,
+   "polymarket_standing_share": 0.291,
+   "yahoo_delay_minutes": 15,
+   "yahoo_delay_corr": 0.93,
+   "kalshi_spread_median": 0.024999999999999967,
+   "cross_venue": {
+    "executable_checked": 23,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.036,
+    "contracts_at_best": 170.0
+   },
+   "bundle_all_yes": {
+    "executable_checked": 71,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.4271,
+    "contracts_at_best": 7.0
+   },
+   "bundle_no_set": {
+    "executable_checked": 69,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0831,
+    "contracts_at_best": 100000.0
+   },
+   "options_indicative": {
+    "indicative_checked": 8,
+    "positive_after_fees": 1,
+    "best_per_dollar": 0.0048
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "snapshots": 80,
+   "previous_close": 7405.98,
+   "polymarket_standing_share": 0.62,
+   "yahoo_delay_minutes": 15,
+   "yahoo_delay_corr": 0.961,
+   "kalshi_spread_median": 0.020000000000000018,
+   "cross_venue": {
+    "executable_checked": 25,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.002,
+    "contracts_at_best": 10.0
+   },
+   "bundle_all_yes": {
+    "executable_checked": 66,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.4198,
+    "contracts_at_best": 43.0
+   },
+   "bundle_no_set": {
+    "executable_checked": 79,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.098,
+    "contracts_at_best": 5.0
+   },
+   "options_indicative": {
+    "indicative_checked": 0,
+    "positive_after_fees": 0,
+    "best_per_dollar": null
+   }
+  },
+  {
+   "day": "2026-12-07",
+   "snapshots": 80,
+   "previous_close": 7297.07,
+   "polymarket_standing_share": 0.671,
+   "yahoo_delay_minutes": 15,
+   "yahoo_delay_corr": 0.949,
+   "kalshi_spread_median": 0.020000000000000018,
+   "cross_venue": {
+    "executable_checked": 32,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0046,
+    "contracts_at_best": 121.0
+   },
+   "bundle_all_yes": {
+    "executable_checked": 76,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.3702,
+    "contracts_at_best": 230.0
+   },
+   "bundle_no_set": {
+    "executable_checked": 76,
+    "profitable_after_fees": 0,
+    "best_per_contract": -0.0608,
+    "contracts_at_best": 6000.0
+   },
+   "options_indicative": {
+    "indicative_checked": 7,
+    "positive_after_fees": 1,
+    "best_per_dollar": 0.0019
+   }
+  }
+ ]
+}

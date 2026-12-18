@@ -1,0 +1,25 @@
+{
+ "rows": [
+  {
+   "stat": "Kalshi bracket windows profitable after fees",
+   "value": "0 of 390",
+   "detail": "Nov 18-24, 5-minute windows"
+  },
+  {
+   "stat": "Kalshi vs Polymarket gap",
+   "value": "1.4c",
+   "detail": "under ~2c of fees, 244 windows"
+  },
+  {
+   "stat": "Best live edge",
+   "value": "~1c a contract",
+   "detail": "gone in seconds"
+  }
+ ],
+ "meta": [
+  {
+   "label": "Input",
+   "value": "Our S&P recorder and LP, Nov 18 - Dec 1, 2026"
+  }
+ ]
+}
